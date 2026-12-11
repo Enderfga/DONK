@@ -1,0 +1,44 @@
+# Multiplayer latent world model wrapper (n_players views tiled with shared world state).
+defaults:
+  - latent_world_model@architecture.config.wm_config: 5b
+
+architecture:
+  _target_: donk.world_model.multi_wrapper_world_model.MultiWrapperWorldModel
+  _convert_: all
+
+  config:
+    _target_: donk.world_model.multi_wrapper_world_model.MultiWrapperWorldModelConfig
+
+    n_players: 4
+
+    wm_config:
+      _target_: donk.world_model.config.LatentWorldModelConfig
+
+      actions: ${dataset.actions}
+
+      video:
+        _target_: donk.ml.image_config.ImageConfig
+        height: 288
+        width: 512
+        channels: 3
+        timesteps: 80
+        fps: 20
+
+      codec_checkpoint: null
+      latent_mean_std: null
+
+      patch_size: 1
+      n_register_tokens: 1
+      spatial_register: true
+      attention_gating: true
+
+      n_context_frames: 78
+      dropout_action_prob: 0.1
+      dropout_action_per_player: true
+      action_subset_drop_prob: 0.5
+      learned_temporal_pool: true
+      causal: true
+      use_codec_posterior_mean: true
+      activation_checkpointing: true
+      ada_attn_ln: true
+      use_clean_past: true

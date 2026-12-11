@@ -1,0 +1,26 @@
+# Stage 1 shared-state distillation (Counter-Strike 2, 2 players): AnyFlow semigroup flow-map.
+# Warm-starts from the multiplayer CS2 teacher via `run.finetune_from=<teacher_ckpt>`.
+defaults:
+  - train_world_model_multi_5b_cs2_state
+  - _self_
+
+model:
+  architecture:
+    config:
+      player_action_mode: local
+      player_order_binding: true
+      wm_config:
+        anyflow_enabled: true
+        anyflow_diffusion_ratio: 0.5
+        anyflow_consistency_ratio: 0.35
+        anyflow_deltatime_type: r
+        anyflow_delta_warmup_steps: 0
+
+optim:
+  optimizer:
+    lr: 5e-5
+    betas: [0.9, 0.95]
+    weight_decay: 0.0
+
+run:
+  steps: 6001

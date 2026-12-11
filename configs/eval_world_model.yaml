@@ -1,0 +1,22 @@
+# Offline world-model evaluation configuration (gFID, gFVD, gFDD, PSNR, LPIPS, SSIM).
+defaults:
+  - _self_
+
+world_model_metrics:
+  _target_: donk.training.metrics.world_model_metrics.WorldModelMetricsConfig
+  _convert_: all
+  checkpoint: null
+  output_dir: null
+  inference:
+    schedule_type: linear
+    noise_level: 0.0
+  num_samples: 2048
+  per_device_batch_size: 1
+  n_context_frames: 38
+  num_unrolled_frames: 20
+  drift_metric_frames: 20
+  fdd_slice_frames: 10
+  eval_temporal_downsampling: null
+  compile: false
+  dino_max_chunk_size: 128
+  num_viz_samples: 8

@@ -1,0 +1,42 @@
+# Single-player latent world model configuration (frozen RAEv2 codec + DONK DiT).
+defaults:
+  - latent_world_model@architecture.config: 5b
+
+architecture:
+  _target_: donk.world_model.latent_world_model.LatentWorldModel
+  _convert_: all
+
+  config:
+    _target_: donk.world_model.config.LatentWorldModelConfig
+
+    actions: ${dataset.actions}
+
+    video:
+      _target_: donk.ml.image_config.ImageConfig
+      height: 288
+      width: 512
+      channels: 3
+      timesteps: 40
+      fps: 20
+
+    codec_checkpoint: null
+    latent_mean_std: null
+
+    patch_size: 1
+    n_register_tokens: 1
+    spatial_register: true
+    attention_gating: true
+
+    n_context_frames: 39
+    dropout_action_prob: 0.1
+    learned_temporal_pool: true
+    causal: true
+    use_codec_posterior_mean: true
+    activation_checkpointing: false
+    ada_attn_ln: true
+    anyflow_enabled: false
+    anyflow_diffusion_ratio: 0.5
+    anyflow_consistency_ratio: 0.25
+    anyflow_deltatime_type: t-r
+    anyflow_delta_warmup_steps: 24000
+    use_clean_past: true

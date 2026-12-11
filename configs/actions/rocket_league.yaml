@@ -1,0 +1,12 @@
+# Rocket League action vocabulary (9 binary keys at 20 FPS).
+target_fps: 20
+valid_keys:
+  - W
+  - A
+  - S
+  - D
+  - Q
+  - E
+  - Space
+  - LShiftKey
+  - LControlKey

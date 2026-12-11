@@ -1,0 +1,14 @@
+# Counter-Strike 2 WebDataset shard configuration.
+defaults:
+  - /actions@actions: opencs2
+  - _self_
+
+kind: opencs2
+bucket: ${oc.env:DONK_S3_BUCKET,null}
+train_prefix: shards/cs2_wds/
+val_prefix: shards/cs2_wds/
+
+n_players: 1
+target_fps: 30
+frame_size: [576, 1024]             # (H, W) 16:9 at 30 FPS.
+exclude_replays: false

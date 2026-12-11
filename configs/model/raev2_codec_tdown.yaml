@@ -1,0 +1,51 @@
+# RAEv2 temporal-downsampling video codec (frozen DINOv3-L encoder + ViT decoder).
+
+loss:
+  _target_: donk.codec.CodecLoss
+  _convert_: all
+
+  weights:
+    _target_: donk.codec.CodecLossWeights
+    loss_mae: 1.0
+    loss_lpips_perceptual: 1.0
+    lpips_perceptual_frame_frac: 0.25
+    loss_dino_latent_consistency: 1.0
+    dino_latent_consistency_frame_frac: 0.25
+    compile_dino: ${run.compile}
+    auto_weight: true
+
+architecture:
+  _target_: donk.codec.VideoCodec
+  _convert_: all
+
+  config:
+    _target_: donk.codec.VideoCodecConfig
+    encoder:
+      latent_dim: 32
+      rae_model: dinov3_vitl16
+      aggregation_layers: [11, 13, 15, 17, 19, 21, 23]
+      bottleneck:
+        stride: 2
+        temporal_stride: 2
+        noise_tau: 0.0
+      compile_dino: ${run.compile}
+      video:
+        height: 288
+        width: 512
+        channels: 3
+        timesteps: 40
+        fps: 20
+
+    decoder:
+      latent_dim: ${..encoder.latent_dim}
+      activation_checkpointing: true
+      bottleneck:
+        stride: ${...encoder.bottleneck.stride}
+      vit_width: 1152
+      vit_depth: 28
+      vit_num_heads: 16
+      mlp_dim_multiplier: 4
+      qk_norm: layernorm
+      patch_size: 16
+      patch_size_t: 2
+      video: ${..encoder.video}

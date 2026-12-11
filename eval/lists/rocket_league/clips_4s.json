@@ -1,0 +1,4619 @@
+{
+  "kind": "rl_long",
+  "clip_len": 118,
+  "n_context_frames": 38,
+  "n_players": 4,
+  "per_match": 5,
+  "replay_pad_sec": 3.0,
+  "n_matches": 62,
+  "entries": [
+    {
+      "match_id": "2026-05-08T20-37-10Z-5f298d",
+      "shard": "test/dataset_00000.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-08T20-37-10Z-5f298d__s0"
+    },
+    {
+      "match_id": "2026-05-09T10-15-51Z-b7fd20",
+      "shard": "test/dataset_00001.tar",
+      "start": 480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 518,
+      "n_players": 4,
+      "player_ids": [
+        328,
+        332,
+        333,
+        334
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-09T10-15-51Z-b7fd20__s480"
+    },
+    {
+      "match_id": "2026-05-10T01-25-13Z-fdcbf9",
+      "shard": "test/dataset_00002.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        480,
+        484,
+        485,
+        486
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T01-25-13Z-fdcbf9__s0"
+    },
+    {
+      "match_id": "2026-05-10T09-50-31Z-8f49f2",
+      "shard": "test/dataset_00003.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        501,
+        505,
+        506,
+        507
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T09-50-31Z-8f49f2__s0"
+    },
+    {
+      "match_id": "2026-05-10T23-26-14Z-67db4f",
+      "shard": "test/dataset_00004.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        588,
+        592,
+        593,
+        594
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-10T23-26-14Z-67db4f__s0"
+    },
+    {
+      "match_id": "2026-05-11T05-41-36Z-fd4f85",
+      "shard": "test/dataset_00005.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        411,
+        415,
+        416,
+        417
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-11T05-41-36Z-fd4f85__s0"
+    },
+    {
+      "match_id": "2026-05-11T14-02-56Z-ea929b",
+      "shard": "test/dataset_00006.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-11T14-02-56Z-ea929b__s0"
+    },
+    {
+      "match_id": "2026-05-11T15-55-44Z-189dad",
+      "shard": "test/dataset_00007.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        357,
+        361,
+        362,
+        363
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-11T15-55-44Z-189dad__s0"
+    },
+    {
+      "match_id": "2026-05-12T05-37-07Z-d83e77",
+      "shard": "test/dataset_00008.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        526,
+        530,
+        531,
+        532
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-12T05-37-07Z-d83e77__s0"
+    },
+    {
+      "match_id": "2026-05-13T18-00-40Z-71cb6b",
+      "shard": "test/dataset_00009.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        267,
+        271,
+        272,
+        273
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-13T18-00-40Z-71cb6b__s0"
+    },
+    {
+      "match_id": "2026-05-13T18-55-40Z-5ff10f",
+      "shard": "test/dataset_00010.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        301,
+        305,
+        306,
+        307
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T18-55-40Z-5ff10f__s0"
+    },
+    {
+      "match_id": "2026-05-13T20-32-47Z-e88a9e",
+      "shard": "test/dataset_00011.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        321,
+        325,
+        326,
+        327
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T20-32-47Z-e88a9e__s0"
+    },
+    {
+      "match_id": "2026-05-13T21-34-58Z-8de141",
+      "shard": "test/dataset_00012.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        337,
+        341,
+        342,
+        343
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T21-34-58Z-8de141__s0"
+    },
+    {
+      "match_id": "2026-05-13T23-29-01Z-52ee67",
+      "shard": "test/dataset_00013.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        417,
+        421,
+        422,
+        423
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T23-29-01Z-52ee67__s0"
+    },
+    {
+      "match_id": "2026-05-14T03-11-22Z-090bf8",
+      "shard": "test/dataset_00014.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        516,
+        520,
+        521,
+        522
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T03-11-22Z-090bf8__s0"
+    },
+    {
+      "match_id": "2026-05-14T03-59-16Z-82019b",
+      "shard": "test/dataset_00015.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        470,
+        474,
+        475,
+        476
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T03-59-16Z-82019b__s0"
+    },
+    {
+      "match_id": "2026-05-14T04-28-19Z-6cdc25",
+      "shard": "test/dataset_00016.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        260,
+        264,
+        265,
+        266
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T04-28-19Z-6cdc25__s0"
+    },
+    {
+      "match_id": "2026-05-14T05-26-09Z-9b8807",
+      "shard": "test/dataset_00017.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        306,
+        310,
+        311,
+        312
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T05-26-09Z-9b8807__s0"
+    },
+    {
+      "match_id": "2026-05-14T06-22-31Z-04ba16",
+      "shard": "test/dataset_00018.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        340,
+        344,
+        345,
+        346
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T06-22-31Z-04ba16__s0"
+    },
+    {
+      "match_id": "2026-05-14T06-43-39Z-49fc7e",
+      "shard": "test/dataset_00019.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T06-43-39Z-49fc7e__s0"
+    },
+    {
+      "match_id": "2026-05-14T07-15-40Z-cc6ba1",
+      "shard": "test/dataset_00020.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T07-15-40Z-cc6ba1__s0"
+    },
+    {
+      "match_id": "2026-05-14T12-57-27Z-245393",
+      "shard": "test/dataset_00021.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        518,
+        522,
+        523,
+        524
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T12-57-27Z-245393__s0"
+    },
+    {
+      "match_id": "2026-05-14T13-09-02Z-b9bf35",
+      "shard": "test/dataset_00022.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        457,
+        461,
+        462,
+        463
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.275,
+      "clip_id": "2026-05-14T13-09-02Z-b9bf35__s0"
+    },
+    {
+      "match_id": "2026-05-14T14-45-28Z-bbd18a",
+      "shard": "test/dataset_00023.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        553,
+        557,
+        558,
+        559
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-14T14-45-28Z-bbd18a__s0"
+    },
+    {
+      "match_id": "2026-05-14T16-20-09Z-dfeb76",
+      "shard": "test/dataset_00024.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        297,
+        301,
+        302,
+        303
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T16-20-09Z-dfeb76__s0"
+    },
+    {
+      "match_id": "2026-05-14T17-12-55Z-c884a0",
+      "shard": "test/dataset_00025.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        341,
+        345,
+        346,
+        347
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T17-12-55Z-c884a0__s0"
+    },
+    {
+      "match_id": "2026-05-14T19-52-11Z-2d848b",
+      "shard": "test/dataset_00026.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.2,
+      "clip_id": "2026-05-14T19-52-11Z-2d848b__s0"
+    },
+    {
+      "match_id": "2026-05-14T20-13-00Z-9c0ecf",
+      "shard": "test/dataset_00027.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        392,
+        396,
+        397,
+        398
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T20-13-00Z-9c0ecf__s0"
+    },
+    {
+      "match_id": "2026-05-14T21-15-36Z-36d97e",
+      "shard": "test/dataset_00028.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        485,
+        489,
+        490,
+        491
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T21-15-36Z-36d97e__s0"
+    },
+    {
+      "match_id": "2026-05-14T22-02-54Z-867f88",
+      "shard": "test/dataset_00029.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        535,
+        539,
+        540,
+        541
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-14T22-02-54Z-867f88__s0"
+    },
+    {
+      "match_id": "2026-05-14T22-34-33Z-a2015e",
+      "shard": "test/dataset_00030.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        596,
+        600,
+        601,
+        602
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T22-34-33Z-a2015e__s0"
+    },
+    {
+      "match_id": "2026-05-14T23-00-48Z-f2f4f5",
+      "shard": "test/dataset_00031.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        440,
+        444,
+        445,
+        446
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T23-00-48Z-f2f4f5__s0"
+    },
+    {
+      "match_id": "2026-05-14T23-36-17Z-695130",
+      "shard": "test/dataset_00032.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        431,
+        435,
+        436,
+        437
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-36-17Z-695130__s0"
+    },
+    {
+      "match_id": "2026-05-14T23-55-04Z-91d317",
+      "shard": "test/dataset_00033.tar",
+      "start": 480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 518,
+      "n_players": 4,
+      "player_ids": [
+        582,
+        586,
+        587,
+        588
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-55-04Z-91d317__s480"
+    },
+    {
+      "match_id": "2026-05-15T00-56-25Z-a03e37",
+      "shard": "test/dataset_00034.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T00-56-25Z-a03e37__s0"
+    },
+    {
+      "match_id": "2026-05-15T00-59-32Z-91dbec",
+      "shard": "test/dataset_00035.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        487,
+        491,
+        492,
+        493
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T00-59-32Z-91dbec__s0"
+    },
+    {
+      "match_id": "2026-05-15T01-16-25Z-9e3385",
+      "shard": "test/dataset_00036.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        281,
+        285,
+        286,
+        287
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-15T01-16-25Z-9e3385__s0"
+    },
+    {
+      "match_id": "2026-05-15T03-16-38Z-bfc2f9",
+      "shard": "test/dataset_00037.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        358,
+        362,
+        363,
+        364
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-16-38Z-bfc2f9__s0"
+    },
+    {
+      "match_id": "2026-05-15T03-19-27Z-ab6c7e",
+      "shard": "test/dataset_00038.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        311,
+        315,
+        316,
+        317
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-19-27Z-ab6c7e__s0"
+    },
+    {
+      "match_id": "2026-05-15T03-33-40Z-d01d8f",
+      "shard": "test/dataset_00039.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        334,
+        338,
+        339,
+        340
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-33-40Z-d01d8f__s0"
+    },
+    {
+      "match_id": "2026-05-15T03-38-45Z-0f81df",
+      "shard": "test/dataset_00040.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        333,
+        337,
+        338,
+        339
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-38-45Z-0f81df__s0"
+    },
+    {
+      "match_id": "2026-05-15T03-56-59Z-e3a44c",
+      "shard": "test/dataset_00041.tar",
+      "start": 480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 518,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-56-59Z-e3a44c__s480"
+    },
+    {
+      "match_id": "2026-05-15T03-58-02Z-f42fe4",
+      "shard": "test/dataset_00042.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        353,
+        357,
+        358,
+        359
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-58-02Z-f42fe4__s0"
+    },
+    {
+      "match_id": "2026-05-15T05-52-52Z-1b82dd",
+      "shard": "test/dataset_00042.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        380,
+        384,
+        385,
+        386
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-52-52Z-1b82dd__s0"
+    },
+    {
+      "match_id": "2026-05-15T05-59-49Z-565a4f",
+      "shard": "test/dataset_00043.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        398,
+        402,
+        403,
+        404
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-59-49Z-565a4f__s0"
+    },
+    {
+      "match_id": "2026-05-15T14-14-24Z-09c432",
+      "shard": "test/dataset_00044.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        258,
+        262,
+        263,
+        264
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-15T14-14-24Z-09c432__s0"
+    },
+    {
+      "match_id": "2026-05-29T18-15-24Z-2b37eb",
+      "shard": "test/dataset_00045.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        280,
+        284,
+        285,
+        286
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-15-24Z-2b37eb__s0"
+    },
+    {
+      "match_id": "2026-05-29T18-17-39Z-fb68d7",
+      "shard": "test/dataset_00046.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-17-39Z-fb68d7__s0"
+    },
+    {
+      "match_id": "2026-05-29T18-26-12Z-ed1ca9",
+      "shard": "test/dataset_00047.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        295,
+        299,
+        300,
+        301
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-12Z-ed1ca9__s0"
+    },
+    {
+      "match_id": "2026-05-29T18-26-16Z-a78ba5",
+      "shard": "test/dataset_00048.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        331,
+        335,
+        336,
+        337
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-16Z-a78ba5__s0"
+    },
+    {
+      "match_id": "2026-05-29T18-50-47Z-6448b3",
+      "shard": "test/dataset_00049.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-50-47Z-6448b3__s0"
+    },
+    {
+      "match_id": "2026-05-29T21-26-09Z-fa4c61",
+      "shard": "test/dataset_00050.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        394,
+        398,
+        399,
+        400
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T21-26-09Z-fa4c61__s0"
+    },
+    {
+      "match_id": "2026-05-30T01-54-01Z-16c3a0",
+      "shard": "test/dataset_00051.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        494,
+        498,
+        499,
+        500
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T01-54-01Z-16c3a0__s0"
+    },
+    {
+      "match_id": "2026-05-30T02-02-12Z-b25fb4",
+      "shard": "test/dataset_00052.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        481,
+        485,
+        486,
+        487
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-02-12Z-b25fb4__s0"
+    },
+    {
+      "match_id": "2026-05-30T02-59-38Z-866559",
+      "shard": "test/dataset_00053.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        486,
+        490,
+        491,
+        492
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-59-38Z-866559__s0"
+    },
+    {
+      "match_id": "2026-05-30T03-59-33Z-d170b2",
+      "shard": "test/dataset_00054.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        512,
+        516,
+        517,
+        518
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T03-59-33Z-d170b2__s0"
+    },
+    {
+      "match_id": "2026-05-30T04-09-19Z-e64537",
+      "shard": "test/dataset_00055.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        591,
+        595,
+        596,
+        597
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T04-09-19Z-e64537__s0"
+    },
+    {
+      "match_id": "2026-05-30T06-08-38Z-efbe60",
+      "shard": "test/dataset_00056.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-08-38Z-efbe60__s0"
+    },
+    {
+      "match_id": "2026-05-30T06-53-38Z-33fb48",
+      "shard": "test/dataset_00057.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-53-38Z-33fb48__s0"
+    },
+    {
+      "match_id": "2026-05-30T07-07-44Z-20b6c6",
+      "shard": "test/dataset_00058.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        296,
+        300,
+        301,
+        302
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T07-07-44Z-20b6c6__s0"
+    },
+    {
+      "match_id": "2026-05-30T08-42-08Z-2a5fa6",
+      "shard": "test/dataset_00059.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        404,
+        408,
+        409,
+        410
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-42-08Z-2a5fa6__s0"
+    },
+    {
+      "match_id": "2026-05-30T08-52-57Z-7c78d9",
+      "shard": "test/dataset_00060.tar",
+      "start": 0,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 38,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-52-57Z-7c78d9__s0"
+    },
+    {
+      "match_id": "2026-05-08T20-37-10Z-5f298d",
+      "shard": "test/dataset_00000.tar",
+      "start": 2240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2278,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-08T20-37-10Z-5f298d__s2240"
+    },
+    {
+      "match_id": "2026-05-09T10-15-51Z-b7fd20",
+      "shard": "test/dataset_00001.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        328,
+        332,
+        333,
+        334
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-09T10-15-51Z-b7fd20__s2320"
+    },
+    {
+      "match_id": "2026-05-10T01-25-13Z-fdcbf9",
+      "shard": "test/dataset_00002.tar",
+      "start": 2640,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2678,
+      "n_players": 4,
+      "player_ids": [
+        480,
+        484,
+        485,
+        486
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T01-25-13Z-fdcbf9__s2640"
+    },
+    {
+      "match_id": "2026-05-10T09-50-31Z-8f49f2",
+      "shard": "test/dataset_00003.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        501,
+        505,
+        506,
+        507
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T09-50-31Z-8f49f2__s1840"
+    },
+    {
+      "match_id": "2026-05-10T23-26-14Z-67db4f",
+      "shard": "test/dataset_00004.tar",
+      "start": 2160,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2198,
+      "n_players": 4,
+      "player_ids": [
+        588,
+        592,
+        593,
+        594
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-10T23-26-14Z-67db4f__s2160"
+    },
+    {
+      "match_id": "2026-05-11T05-41-36Z-fd4f85",
+      "shard": "test/dataset_00005.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        411,
+        415,
+        416,
+        417
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-11T05-41-36Z-fd4f85__s1840"
+    },
+    {
+      "match_id": "2026-05-11T14-02-56Z-ea929b",
+      "shard": "test/dataset_00006.tar",
+      "start": 1760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1798,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-11T14-02-56Z-ea929b__s1760"
+    },
+    {
+      "match_id": "2026-05-11T15-55-44Z-189dad",
+      "shard": "test/dataset_00007.tar",
+      "start": 1600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1638,
+      "n_players": 4,
+      "player_ids": [
+        357,
+        361,
+        362,
+        363
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-11T15-55-44Z-189dad__s1600"
+    },
+    {
+      "match_id": "2026-05-12T05-37-07Z-d83e77",
+      "shard": "test/dataset_00008.tar",
+      "start": 1920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1958,
+      "n_players": 4,
+      "player_ids": [
+        526,
+        530,
+        531,
+        532
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-12T05-37-07Z-d83e77__s1920"
+    },
+    {
+      "match_id": "2026-05-13T18-00-40Z-71cb6b",
+      "shard": "test/dataset_00009.tar",
+      "start": 2560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2598,
+      "n_players": 4,
+      "player_ids": [
+        267,
+        271,
+        272,
+        273
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-13T18-00-40Z-71cb6b__s2560"
+    },
+    {
+      "match_id": "2026-05-13T18-55-40Z-5ff10f",
+      "shard": "test/dataset_00010.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        301,
+        305,
+        306,
+        307
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T18-55-40Z-5ff10f__s1840"
+    },
+    {
+      "match_id": "2026-05-13T20-32-47Z-e88a9e",
+      "shard": "test/dataset_00011.tar",
+      "start": 2000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2038,
+      "n_players": 4,
+      "player_ids": [
+        321,
+        325,
+        326,
+        327
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T20-32-47Z-e88a9e__s2000"
+    },
+    {
+      "match_id": "2026-05-13T21-34-58Z-8de141",
+      "shard": "test/dataset_00012.tar",
+      "start": 1600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1638,
+      "n_players": 4,
+      "player_ids": [
+        337,
+        341,
+        342,
+        343
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T21-34-58Z-8de141__s1600"
+    },
+    {
+      "match_id": "2026-05-13T23-29-01Z-52ee67",
+      "shard": "test/dataset_00013.tar",
+      "start": 1440,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1478,
+      "n_players": 4,
+      "player_ids": [
+        417,
+        421,
+        422,
+        423
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T23-29-01Z-52ee67__s1440"
+    },
+    {
+      "match_id": "2026-05-14T03-11-22Z-090bf8",
+      "shard": "test/dataset_00014.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        516,
+        520,
+        521,
+        522
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T03-11-22Z-090bf8__s1840"
+    },
+    {
+      "match_id": "2026-05-14T03-59-16Z-82019b",
+      "shard": "test/dataset_00015.tar",
+      "start": 1920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1958,
+      "n_players": 4,
+      "player_ids": [
+        470,
+        474,
+        475,
+        476
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T03-59-16Z-82019b__s1920"
+    },
+    {
+      "match_id": "2026-05-14T04-28-19Z-6cdc25",
+      "shard": "test/dataset_00016.tar",
+      "start": 1440,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1478,
+      "n_players": 4,
+      "player_ids": [
+        260,
+        264,
+        265,
+        266
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T04-28-19Z-6cdc25__s1440"
+    },
+    {
+      "match_id": "2026-05-14T05-26-09Z-9b8807",
+      "shard": "test/dataset_00017.tar",
+      "start": 1440,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1478,
+      "n_players": 4,
+      "player_ids": [
+        306,
+        310,
+        311,
+        312
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T05-26-09Z-9b8807__s1440"
+    },
+    {
+      "match_id": "2026-05-14T06-22-31Z-04ba16",
+      "shard": "test/dataset_00018.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        340,
+        344,
+        345,
+        346
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T06-22-31Z-04ba16__s2320"
+    },
+    {
+      "match_id": "2026-05-14T06-43-39Z-49fc7e",
+      "shard": "test/dataset_00019.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T06-43-39Z-49fc7e__s2320"
+    },
+    {
+      "match_id": "2026-05-14T07-15-40Z-cc6ba1",
+      "shard": "test/dataset_00020.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T07-15-40Z-cc6ba1__s1840"
+    },
+    {
+      "match_id": "2026-05-14T12-57-27Z-245393",
+      "shard": "test/dataset_00021.tar",
+      "start": 2800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2838,
+      "n_players": 4,
+      "player_ids": [
+        518,
+        522,
+        523,
+        524
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T12-57-27Z-245393__s2800"
+    },
+    {
+      "match_id": "2026-05-14T13-09-02Z-b9bf35",
+      "shard": "test/dataset_00022.tar",
+      "start": 1760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1798,
+      "n_players": 4,
+      "player_ids": [
+        457,
+        461,
+        462,
+        463
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.275,
+      "clip_id": "2026-05-14T13-09-02Z-b9bf35__s1760"
+    },
+    {
+      "match_id": "2026-05-14T14-45-28Z-bbd18a",
+      "shard": "test/dataset_00023.tar",
+      "start": 3040,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3078,
+      "n_players": 4,
+      "player_ids": [
+        553,
+        557,
+        558,
+        559
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-14T14-45-28Z-bbd18a__s3040"
+    },
+    {
+      "match_id": "2026-05-14T16-20-09Z-dfeb76",
+      "shard": "test/dataset_00024.tar",
+      "start": 3360,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3398,
+      "n_players": 4,
+      "player_ids": [
+        297,
+        301,
+        302,
+        303
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T16-20-09Z-dfeb76__s3360"
+    },
+    {
+      "match_id": "2026-05-14T17-12-55Z-c884a0",
+      "shard": "test/dataset_00025.tar",
+      "start": 1920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1958,
+      "n_players": 4,
+      "player_ids": [
+        341,
+        345,
+        346,
+        347
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T17-12-55Z-c884a0__s1920"
+    },
+    {
+      "match_id": "2026-05-14T19-52-11Z-2d848b",
+      "shard": "test/dataset_00026.tar",
+      "start": 1760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1798,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.2,
+      "clip_id": "2026-05-14T19-52-11Z-2d848b__s1760"
+    },
+    {
+      "match_id": "2026-05-14T20-13-00Z-9c0ecf",
+      "shard": "test/dataset_00027.tar",
+      "start": 2400,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2438,
+      "n_players": 4,
+      "player_ids": [
+        392,
+        396,
+        397,
+        398
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T20-13-00Z-9c0ecf__s2400"
+    },
+    {
+      "match_id": "2026-05-14T21-15-36Z-36d97e",
+      "shard": "test/dataset_00028.tar",
+      "start": 2720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2758,
+      "n_players": 4,
+      "player_ids": [
+        485,
+        489,
+        490,
+        491
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T21-15-36Z-36d97e__s2720"
+    },
+    {
+      "match_id": "2026-05-14T22-02-54Z-867f88",
+      "shard": "test/dataset_00029.tar",
+      "start": 2240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2278,
+      "n_players": 4,
+      "player_ids": [
+        535,
+        539,
+        540,
+        541
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-14T22-02-54Z-867f88__s2240"
+    },
+    {
+      "match_id": "2026-05-14T22-34-33Z-a2015e",
+      "shard": "test/dataset_00030.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        596,
+        600,
+        601,
+        602
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T22-34-33Z-a2015e__s1840"
+    },
+    {
+      "match_id": "2026-05-14T23-00-48Z-f2f4f5",
+      "shard": "test/dataset_00031.tar",
+      "start": 2640,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2678,
+      "n_players": 4,
+      "player_ids": [
+        440,
+        444,
+        445,
+        446
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T23-00-48Z-f2f4f5__s2640"
+    },
+    {
+      "match_id": "2026-05-14T23-36-17Z-695130",
+      "shard": "test/dataset_00032.tar",
+      "start": 1920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1958,
+      "n_players": 4,
+      "player_ids": [
+        431,
+        435,
+        436,
+        437
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-36-17Z-695130__s1920"
+    },
+    {
+      "match_id": "2026-05-14T23-55-04Z-91d317",
+      "shard": "test/dataset_00033.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        582,
+        586,
+        587,
+        588
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-55-04Z-91d317__s2320"
+    },
+    {
+      "match_id": "2026-05-15T00-56-25Z-a03e37",
+      "shard": "test/dataset_00034.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T00-56-25Z-a03e37__s2320"
+    },
+    {
+      "match_id": "2026-05-15T00-59-32Z-91dbec",
+      "shard": "test/dataset_00035.tar",
+      "start": 1440,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1478,
+      "n_players": 4,
+      "player_ids": [
+        487,
+        491,
+        492,
+        493
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T00-59-32Z-91dbec__s1440"
+    },
+    {
+      "match_id": "2026-05-15T01-16-25Z-9e3385",
+      "shard": "test/dataset_00036.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        281,
+        285,
+        286,
+        287
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-15T01-16-25Z-9e3385__s1840"
+    },
+    {
+      "match_id": "2026-05-15T03-16-38Z-bfc2f9",
+      "shard": "test/dataset_00037.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        358,
+        362,
+        363,
+        364
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-16-38Z-bfc2f9__s1840"
+    },
+    {
+      "match_id": "2026-05-15T03-19-27Z-ab6c7e",
+      "shard": "test/dataset_00038.tar",
+      "start": 2800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2838,
+      "n_players": 4,
+      "player_ids": [
+        311,
+        315,
+        316,
+        317
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-19-27Z-ab6c7e__s2800"
+    },
+    {
+      "match_id": "2026-05-15T03-33-40Z-d01d8f",
+      "shard": "test/dataset_00039.tar",
+      "start": 2000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2038,
+      "n_players": 4,
+      "player_ids": [
+        334,
+        338,
+        339,
+        340
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-33-40Z-d01d8f__s2000"
+    },
+    {
+      "match_id": "2026-05-15T03-38-45Z-0f81df",
+      "shard": "test/dataset_00040.tar",
+      "start": 3120,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3158,
+      "n_players": 4,
+      "player_ids": [
+        333,
+        337,
+        338,
+        339
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-38-45Z-0f81df__s3120"
+    },
+    {
+      "match_id": "2026-05-15T03-56-59Z-e3a44c",
+      "shard": "test/dataset_00041.tar",
+      "start": 3120,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3158,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-56-59Z-e3a44c__s3120"
+    },
+    {
+      "match_id": "2026-05-15T03-58-02Z-f42fe4",
+      "shard": "test/dataset_00042.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        353,
+        357,
+        358,
+        359
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-58-02Z-f42fe4__s1840"
+    },
+    {
+      "match_id": "2026-05-15T05-52-52Z-1b82dd",
+      "shard": "test/dataset_00042.tar",
+      "start": 2640,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2678,
+      "n_players": 4,
+      "player_ids": [
+        380,
+        384,
+        385,
+        386
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-52-52Z-1b82dd__s2640"
+    },
+    {
+      "match_id": "2026-05-15T05-59-49Z-565a4f",
+      "shard": "test/dataset_00043.tar",
+      "start": 2640,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2678,
+      "n_players": 4,
+      "player_ids": [
+        398,
+        402,
+        403,
+        404
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-59-49Z-565a4f__s2640"
+    },
+    {
+      "match_id": "2026-05-15T14-14-24Z-09c432",
+      "shard": "test/dataset_00044.tar",
+      "start": 1680,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1718,
+      "n_players": 4,
+      "player_ids": [
+        258,
+        262,
+        263,
+        264
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-15T14-14-24Z-09c432__s1680"
+    },
+    {
+      "match_id": "2026-05-29T18-15-24Z-2b37eb",
+      "shard": "test/dataset_00045.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        280,
+        284,
+        285,
+        286
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-15-24Z-2b37eb__s2320"
+    },
+    {
+      "match_id": "2026-05-29T18-17-39Z-fb68d7",
+      "shard": "test/dataset_00046.tar",
+      "start": 1840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1878,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-17-39Z-fb68d7__s1840"
+    },
+    {
+      "match_id": "2026-05-29T18-26-12Z-ed1ca9",
+      "shard": "test/dataset_00047.tar",
+      "start": 2400,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2438,
+      "n_players": 4,
+      "player_ids": [
+        295,
+        299,
+        300,
+        301
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-12Z-ed1ca9__s2400"
+    },
+    {
+      "match_id": "2026-05-29T18-26-16Z-a78ba5",
+      "shard": "test/dataset_00048.tar",
+      "start": 1920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1958,
+      "n_players": 4,
+      "player_ids": [
+        331,
+        335,
+        336,
+        337
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-16Z-a78ba5__s1920"
+    },
+    {
+      "match_id": "2026-05-29T18-50-47Z-6448b3",
+      "shard": "test/dataset_00049.tar",
+      "start": 2560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2598,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-50-47Z-6448b3__s2560"
+    },
+    {
+      "match_id": "2026-05-29T21-26-09Z-fa4c61",
+      "shard": "test/dataset_00050.tar",
+      "start": 2800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2838,
+      "n_players": 4,
+      "player_ids": [
+        394,
+        398,
+        399,
+        400
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T21-26-09Z-fa4c61__s2800"
+    },
+    {
+      "match_id": "2026-05-30T01-54-01Z-16c3a0",
+      "shard": "test/dataset_00051.tar",
+      "start": 3040,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3078,
+      "n_players": 4,
+      "player_ids": [
+        494,
+        498,
+        499,
+        500
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T01-54-01Z-16c3a0__s3040"
+    },
+    {
+      "match_id": "2026-05-30T02-02-12Z-b25fb4",
+      "shard": "test/dataset_00052.tar",
+      "start": 2240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2278,
+      "n_players": 4,
+      "player_ids": [
+        481,
+        485,
+        486,
+        487
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-02-12Z-b25fb4__s2240"
+    },
+    {
+      "match_id": "2026-05-30T02-59-38Z-866559",
+      "shard": "test/dataset_00053.tar",
+      "start": 3200,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3238,
+      "n_players": 4,
+      "player_ids": [
+        486,
+        490,
+        491,
+        492
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-59-38Z-866559__s3200"
+    },
+    {
+      "match_id": "2026-05-30T03-59-33Z-d170b2",
+      "shard": "test/dataset_00054.tar",
+      "start": 1760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 1798,
+      "n_players": 4,
+      "player_ids": [
+        512,
+        516,
+        517,
+        518
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T03-59-33Z-d170b2__s1760"
+    },
+    {
+      "match_id": "2026-05-30T04-09-19Z-e64537",
+      "shard": "test/dataset_00055.tar",
+      "start": 3440,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3478,
+      "n_players": 4,
+      "player_ids": [
+        591,
+        595,
+        596,
+        597
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T04-09-19Z-e64537__s3440"
+    },
+    {
+      "match_id": "2026-05-30T06-08-38Z-efbe60",
+      "shard": "test/dataset_00056.tar",
+      "start": 2080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2118,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-08-38Z-efbe60__s2080"
+    },
+    {
+      "match_id": "2026-05-30T06-53-38Z-33fb48",
+      "shard": "test/dataset_00057.tar",
+      "start": 2240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2278,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-53-38Z-33fb48__s2240"
+    },
+    {
+      "match_id": "2026-05-30T07-07-44Z-20b6c6",
+      "shard": "test/dataset_00058.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        296,
+        300,
+        301,
+        302
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T07-07-44Z-20b6c6__s4080"
+    },
+    {
+      "match_id": "2026-05-30T08-42-08Z-2a5fa6",
+      "shard": "test/dataset_00059.tar",
+      "start": 2320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2358,
+      "n_players": 4,
+      "player_ids": [
+        404,
+        408,
+        409,
+        410
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-42-08Z-2a5fa6__s2320"
+    },
+    {
+      "match_id": "2026-05-30T08-52-57Z-7c78d9",
+      "shard": "test/dataset_00060.tar",
+      "start": 3120,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3158,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-52-57Z-7c78d9__s3120"
+    },
+    {
+      "match_id": "2026-05-08T20-37-10Z-5f298d",
+      "shard": "test/dataset_00000.tar",
+      "start": 3680,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3718,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-08T20-37-10Z-5f298d__s3680"
+    },
+    {
+      "match_id": "2026-05-09T10-15-51Z-b7fd20",
+      "shard": "test/dataset_00001.tar",
+      "start": 4480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4518,
+      "n_players": 4,
+      "player_ids": [
+        328,
+        332,
+        333,
+        334
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-09T10-15-51Z-b7fd20__s4480"
+    },
+    {
+      "match_id": "2026-05-10T01-25-13Z-fdcbf9",
+      "shard": "test/dataset_00002.tar",
+      "start": 5360,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5398,
+      "n_players": 4,
+      "player_ids": [
+        480,
+        484,
+        485,
+        486
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T01-25-13Z-fdcbf9__s5360"
+    },
+    {
+      "match_id": "2026-05-10T09-50-31Z-8f49f2",
+      "shard": "test/dataset_00003.tar",
+      "start": 3760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3798,
+      "n_players": 4,
+      "player_ids": [
+        501,
+        505,
+        506,
+        507
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T09-50-31Z-8f49f2__s3760"
+    },
+    {
+      "match_id": "2026-05-10T23-26-14Z-67db4f",
+      "shard": "test/dataset_00004.tar",
+      "start": 4320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4358,
+      "n_players": 4,
+      "player_ids": [
+        588,
+        592,
+        593,
+        594
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-10T23-26-14Z-67db4f__s4320"
+    },
+    {
+      "match_id": "2026-05-11T05-41-36Z-fd4f85",
+      "shard": "test/dataset_00005.tar",
+      "start": 3280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3318,
+      "n_players": 4,
+      "player_ids": [
+        411,
+        415,
+        416,
+        417
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-11T05-41-36Z-fd4f85__s3280"
+    },
+    {
+      "match_id": "2026-05-11T14-02-56Z-ea929b",
+      "shard": "test/dataset_00006.tar",
+      "start": 3600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3638,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-11T14-02-56Z-ea929b__s3600"
+    },
+    {
+      "match_id": "2026-05-11T15-55-44Z-189dad",
+      "shard": "test/dataset_00007.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        357,
+        361,
+        362,
+        363
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-11T15-55-44Z-189dad__s4080"
+    },
+    {
+      "match_id": "2026-05-12T05-37-07Z-d83e77",
+      "shard": "test/dataset_00008.tar",
+      "start": 3360,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3398,
+      "n_players": 4,
+      "player_ids": [
+        526,
+        530,
+        531,
+        532
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-12T05-37-07Z-d83e77__s3360"
+    },
+    {
+      "match_id": "2026-05-13T18-00-40Z-71cb6b",
+      "shard": "test/dataset_00009.tar",
+      "start": 5280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5318,
+      "n_players": 4,
+      "player_ids": [
+        267,
+        271,
+        272,
+        273
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-13T18-00-40Z-71cb6b__s5280"
+    },
+    {
+      "match_id": "2026-05-13T18-55-40Z-5ff10f",
+      "shard": "test/dataset_00010.tar",
+      "start": 4000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4038,
+      "n_players": 4,
+      "player_ids": [
+        301,
+        305,
+        306,
+        307
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T18-55-40Z-5ff10f__s4000"
+    },
+    {
+      "match_id": "2026-05-13T20-32-47Z-e88a9e",
+      "shard": "test/dataset_00011.tar",
+      "start": 4960,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4998,
+      "n_players": 4,
+      "player_ids": [
+        321,
+        325,
+        326,
+        327
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T20-32-47Z-e88a9e__s4960"
+    },
+    {
+      "match_id": "2026-05-13T21-34-58Z-8de141",
+      "shard": "test/dataset_00012.tar",
+      "start": 3200,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3238,
+      "n_players": 4,
+      "player_ids": [
+        337,
+        341,
+        342,
+        343
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T21-34-58Z-8de141__s3200"
+    },
+    {
+      "match_id": "2026-05-13T23-29-01Z-52ee67",
+      "shard": "test/dataset_00013.tar",
+      "start": 2880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 2918,
+      "n_players": 4,
+      "player_ids": [
+        417,
+        421,
+        422,
+        423
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T23-29-01Z-52ee67__s2880"
+    },
+    {
+      "match_id": "2026-05-14T03-11-22Z-090bf8",
+      "shard": "test/dataset_00014.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        516,
+        520,
+        521,
+        522
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T03-11-22Z-090bf8__s4080"
+    },
+    {
+      "match_id": "2026-05-14T03-59-16Z-82019b",
+      "shard": "test/dataset_00015.tar",
+      "start": 4400,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4438,
+      "n_players": 4,
+      "player_ids": [
+        470,
+        474,
+        475,
+        476
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T03-59-16Z-82019b__s4400"
+    },
+    {
+      "match_id": "2026-05-14T04-28-19Z-6cdc25",
+      "shard": "test/dataset_00016.tar",
+      "start": 3280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3318,
+      "n_players": 4,
+      "player_ids": [
+        260,
+        264,
+        265,
+        266
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T04-28-19Z-6cdc25__s3280"
+    },
+    {
+      "match_id": "2026-05-14T05-26-09Z-9b8807",
+      "shard": "test/dataset_00017.tar",
+      "start": 4560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4598,
+      "n_players": 4,
+      "player_ids": [
+        306,
+        310,
+        311,
+        312
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T05-26-09Z-9b8807__s4560"
+    },
+    {
+      "match_id": "2026-05-14T06-22-31Z-04ba16",
+      "shard": "test/dataset_00018.tar",
+      "start": 5040,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5078,
+      "n_players": 4,
+      "player_ids": [
+        340,
+        344,
+        345,
+        346
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T06-22-31Z-04ba16__s5040"
+    },
+    {
+      "match_id": "2026-05-14T06-43-39Z-49fc7e",
+      "shard": "test/dataset_00019.tar",
+      "start": 3760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3798,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T06-43-39Z-49fc7e__s3760"
+    },
+    {
+      "match_id": "2026-05-14T07-15-40Z-cc6ba1",
+      "shard": "test/dataset_00020.tar",
+      "start": 4320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4358,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T07-15-40Z-cc6ba1__s4320"
+    },
+    {
+      "match_id": "2026-05-14T12-57-27Z-245393",
+      "shard": "test/dataset_00021.tar",
+      "start": 4240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4278,
+      "n_players": 4,
+      "player_ids": [
+        518,
+        522,
+        523,
+        524
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T12-57-27Z-245393__s4240"
+    },
+    {
+      "match_id": "2026-05-14T13-09-02Z-b9bf35",
+      "shard": "test/dataset_00022.tar",
+      "start": 3200,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3238,
+      "n_players": 4,
+      "player_ids": [
+        457,
+        461,
+        462,
+        463
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.275,
+      "clip_id": "2026-05-14T13-09-02Z-b9bf35__s3200"
+    },
+    {
+      "match_id": "2026-05-14T14-45-28Z-bbd18a",
+      "shard": "test/dataset_00023.tar",
+      "start": 4880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4918,
+      "n_players": 4,
+      "player_ids": [
+        553,
+        557,
+        558,
+        559
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-14T14-45-28Z-bbd18a__s4880"
+    },
+    {
+      "match_id": "2026-05-14T16-20-09Z-dfeb76",
+      "shard": "test/dataset_00024.tar",
+      "start": 5120,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5158,
+      "n_players": 4,
+      "player_ids": [
+        297,
+        301,
+        302,
+        303
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T16-20-09Z-dfeb76__s5120"
+    },
+    {
+      "match_id": "2026-05-14T17-12-55Z-c884a0",
+      "shard": "test/dataset_00025.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        341,
+        345,
+        346,
+        347
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T17-12-55Z-c884a0__s4080"
+    },
+    {
+      "match_id": "2026-05-14T19-52-11Z-2d848b",
+      "shard": "test/dataset_00026.tar",
+      "start": 4000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4038,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.2,
+      "clip_id": "2026-05-14T19-52-11Z-2d848b__s4000"
+    },
+    {
+      "match_id": "2026-05-14T20-13-00Z-9c0ecf",
+      "shard": "test/dataset_00027.tar",
+      "start": 4720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4758,
+      "n_players": 4,
+      "player_ids": [
+        392,
+        396,
+        397,
+        398
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T20-13-00Z-9c0ecf__s4720"
+    },
+    {
+      "match_id": "2026-05-14T21-15-36Z-36d97e",
+      "shard": "test/dataset_00028.tar",
+      "start": 5280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5318,
+      "n_players": 4,
+      "player_ids": [
+        485,
+        489,
+        490,
+        491
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T21-15-36Z-36d97e__s5280"
+    },
+    {
+      "match_id": "2026-05-14T22-02-54Z-867f88",
+      "shard": "test/dataset_00029.tar",
+      "start": 4000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4038,
+      "n_players": 4,
+      "player_ids": [
+        535,
+        539,
+        540,
+        541
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-14T22-02-54Z-867f88__s4000"
+    },
+    {
+      "match_id": "2026-05-14T22-34-33Z-a2015e",
+      "shard": "test/dataset_00030.tar",
+      "start": 4160,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4198,
+      "n_players": 4,
+      "player_ids": [
+        596,
+        600,
+        601,
+        602
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T22-34-33Z-a2015e__s4160"
+    },
+    {
+      "match_id": "2026-05-14T23-00-48Z-f2f4f5",
+      "shard": "test/dataset_00031.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        440,
+        444,
+        445,
+        446
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T23-00-48Z-f2f4f5__s4080"
+    },
+    {
+      "match_id": "2026-05-14T23-36-17Z-695130",
+      "shard": "test/dataset_00032.tar",
+      "start": 4720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4758,
+      "n_players": 4,
+      "player_ids": [
+        431,
+        435,
+        436,
+        437
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-36-17Z-695130__s4720"
+    },
+    {
+      "match_id": "2026-05-14T23-55-04Z-91d317",
+      "shard": "test/dataset_00033.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        582,
+        586,
+        587,
+        588
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-55-04Z-91d317__s4080"
+    },
+    {
+      "match_id": "2026-05-15T00-56-25Z-a03e37",
+      "shard": "test/dataset_00034.tar",
+      "start": 3760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3798,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T00-56-25Z-a03e37__s3760"
+    },
+    {
+      "match_id": "2026-05-15T00-59-32Z-91dbec",
+      "shard": "test/dataset_00035.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        487,
+        491,
+        492,
+        493
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T00-59-32Z-91dbec__s4080"
+    },
+    {
+      "match_id": "2026-05-15T01-16-25Z-9e3385",
+      "shard": "test/dataset_00036.tar",
+      "start": 3680,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3718,
+      "n_players": 4,
+      "player_ids": [
+        281,
+        285,
+        286,
+        287
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-15T01-16-25Z-9e3385__s3680"
+    },
+    {
+      "match_id": "2026-05-15T03-16-38Z-bfc2f9",
+      "shard": "test/dataset_00037.tar",
+      "start": 3920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3958,
+      "n_players": 4,
+      "player_ids": [
+        358,
+        362,
+        363,
+        364
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-16-38Z-bfc2f9__s3920"
+    },
+    {
+      "match_id": "2026-05-15T03-19-27Z-ab6c7e",
+      "shard": "test/dataset_00038.tar",
+      "start": 4240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4278,
+      "n_players": 4,
+      "player_ids": [
+        311,
+        315,
+        316,
+        317
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-19-27Z-ab6c7e__s4240"
+    },
+    {
+      "match_id": "2026-05-15T03-33-40Z-d01d8f",
+      "shard": "test/dataset_00039.tar",
+      "start": 4880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4918,
+      "n_players": 4,
+      "player_ids": [
+        334,
+        338,
+        339,
+        340
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-33-40Z-d01d8f__s4880"
+    },
+    {
+      "match_id": "2026-05-15T03-38-45Z-0f81df",
+      "shard": "test/dataset_00040.tar",
+      "start": 5920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5958,
+      "n_players": 4,
+      "player_ids": [
+        333,
+        337,
+        338,
+        339
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-38-45Z-0f81df__s5920"
+    },
+    {
+      "match_id": "2026-05-15T03-56-59Z-e3a44c",
+      "shard": "test/dataset_00041.tar",
+      "start": 5360,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5398,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-56-59Z-e3a44c__s5360"
+    },
+    {
+      "match_id": "2026-05-15T03-58-02Z-f42fe4",
+      "shard": "test/dataset_00042.tar",
+      "start": 3280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 3318,
+      "n_players": 4,
+      "player_ids": [
+        353,
+        357,
+        358,
+        359
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-58-02Z-f42fe4__s3280"
+    },
+    {
+      "match_id": "2026-05-15T05-52-52Z-1b82dd",
+      "shard": "test/dataset_00042.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        380,
+        384,
+        385,
+        386
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-52-52Z-1b82dd__s4080"
+    },
+    {
+      "match_id": "2026-05-15T05-59-49Z-565a4f",
+      "shard": "test/dataset_00043.tar",
+      "start": 4800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4838,
+      "n_players": 4,
+      "player_ids": [
+        398,
+        402,
+        403,
+        404
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-59-49Z-565a4f__s4800"
+    },
+    {
+      "match_id": "2026-05-15T14-14-24Z-09c432",
+      "shard": "test/dataset_00044.tar",
+      "start": 4400,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4438,
+      "n_players": 4,
+      "player_ids": [
+        258,
+        262,
+        263,
+        264
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-15T14-14-24Z-09c432__s4400"
+    },
+    {
+      "match_id": "2026-05-29T18-15-24Z-2b37eb",
+      "shard": "test/dataset_00045.tar",
+      "start": 4880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4918,
+      "n_players": 4,
+      "player_ids": [
+        280,
+        284,
+        285,
+        286
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-15-24Z-2b37eb__s4880"
+    },
+    {
+      "match_id": "2026-05-29T18-17-39Z-fb68d7",
+      "shard": "test/dataset_00046.tar",
+      "start": 4160,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4198,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-17-39Z-fb68d7__s4160"
+    },
+    {
+      "match_id": "2026-05-29T18-26-12Z-ed1ca9",
+      "shard": "test/dataset_00047.tar",
+      "start": 4640,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4678,
+      "n_players": 4,
+      "player_ids": [
+        295,
+        299,
+        300,
+        301
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-12Z-ed1ca9__s4640"
+    },
+    {
+      "match_id": "2026-05-29T18-26-16Z-a78ba5",
+      "shard": "test/dataset_00048.tar",
+      "start": 4160,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4198,
+      "n_players": 4,
+      "player_ids": [
+        331,
+        335,
+        336,
+        337
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-16Z-a78ba5__s4160"
+    },
+    {
+      "match_id": "2026-05-29T18-50-47Z-6448b3",
+      "shard": "test/dataset_00049.tar",
+      "start": 4800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4838,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-50-47Z-6448b3__s4800"
+    },
+    {
+      "match_id": "2026-05-29T21-26-09Z-fa4c61",
+      "shard": "test/dataset_00050.tar",
+      "start": 6000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6038,
+      "n_players": 4,
+      "player_ids": [
+        394,
+        398,
+        399,
+        400
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T21-26-09Z-fa4c61__s6000"
+    },
+    {
+      "match_id": "2026-05-30T01-54-01Z-16c3a0",
+      "shard": "test/dataset_00051.tar",
+      "start": 6000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6038,
+      "n_players": 4,
+      "player_ids": [
+        494,
+        498,
+        499,
+        500
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T01-54-01Z-16c3a0__s6000"
+    },
+    {
+      "match_id": "2026-05-30T02-02-12Z-b25fb4",
+      "shard": "test/dataset_00052.tar",
+      "start": 5360,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5398,
+      "n_players": 4,
+      "player_ids": [
+        481,
+        485,
+        486,
+        487
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-02-12Z-b25fb4__s5360"
+    },
+    {
+      "match_id": "2026-05-30T02-59-38Z-866559",
+      "shard": "test/dataset_00053.tar",
+      "start": 5760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5798,
+      "n_players": 4,
+      "player_ids": [
+        486,
+        490,
+        491,
+        492
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-59-38Z-866559__s5760"
+    },
+    {
+      "match_id": "2026-05-30T03-59-33Z-d170b2",
+      "shard": "test/dataset_00054.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        512,
+        516,
+        517,
+        518
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T03-59-33Z-d170b2__s4080"
+    },
+    {
+      "match_id": "2026-05-30T04-09-19Z-e64537",
+      "shard": "test/dataset_00055.tar",
+      "start": 6320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6358,
+      "n_players": 4,
+      "player_ids": [
+        591,
+        595,
+        596,
+        597
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T04-09-19Z-e64537__s6320"
+    },
+    {
+      "match_id": "2026-05-30T06-08-38Z-efbe60",
+      "shard": "test/dataset_00056.tar",
+      "start": 4800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4838,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-08-38Z-efbe60__s4800"
+    },
+    {
+      "match_id": "2026-05-30T06-53-38Z-33fb48",
+      "shard": "test/dataset_00057.tar",
+      "start": 5280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5318,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-53-38Z-33fb48__s5280"
+    },
+    {
+      "match_id": "2026-05-30T07-07-44Z-20b6c6",
+      "shard": "test/dataset_00058.tar",
+      "start": 7280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7318,
+      "n_players": 4,
+      "player_ids": [
+        296,
+        300,
+        301,
+        302
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T07-07-44Z-20b6c6__s7280"
+    },
+    {
+      "match_id": "2026-05-30T08-42-08Z-2a5fa6",
+      "shard": "test/dataset_00059.tar",
+      "start": 4080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4118,
+      "n_players": 4,
+      "player_ids": [
+        404,
+        408,
+        409,
+        410
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-42-08Z-2a5fa6__s4080"
+    },
+    {
+      "match_id": "2026-05-30T08-52-57Z-7c78d9",
+      "shard": "test/dataset_00060.tar",
+      "start": 5520,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5558,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-52-57Z-7c78d9__s5520"
+    },
+    {
+      "match_id": "2026-05-08T20-37-10Z-5f298d",
+      "shard": "test/dataset_00000.tar",
+      "start": 6080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6118,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-08T20-37-10Z-5f298d__s6080"
+    },
+    {
+      "match_id": "2026-05-09T10-15-51Z-b7fd20",
+      "shard": "test/dataset_00001.tar",
+      "start": 6480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6518,
+      "n_players": 4,
+      "player_ids": [
+        328,
+        332,
+        333,
+        334
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-09T10-15-51Z-b7fd20__s6480"
+    },
+    {
+      "match_id": "2026-05-10T01-25-13Z-fdcbf9",
+      "shard": "test/dataset_00002.tar",
+      "start": 7600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7638,
+      "n_players": 4,
+      "player_ids": [
+        480,
+        484,
+        485,
+        486
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T01-25-13Z-fdcbf9__s7600"
+    },
+    {
+      "match_id": "2026-05-10T09-50-31Z-8f49f2",
+      "shard": "test/dataset_00003.tar",
+      "start": 5600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5638,
+      "n_players": 4,
+      "player_ids": [
+        501,
+        505,
+        506,
+        507
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T09-50-31Z-8f49f2__s5600"
+    },
+    {
+      "match_id": "2026-05-10T23-26-14Z-67db4f",
+      "shard": "test/dataset_00004.tar",
+      "start": 6240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6278,
+      "n_players": 4,
+      "player_ids": [
+        588,
+        592,
+        593,
+        594
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-10T23-26-14Z-67db4f__s6240"
+    },
+    {
+      "match_id": "2026-05-11T05-41-36Z-fd4f85",
+      "shard": "test/dataset_00005.tar",
+      "start": 5440,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5478,
+      "n_players": 4,
+      "player_ids": [
+        411,
+        415,
+        416,
+        417
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-11T05-41-36Z-fd4f85__s5440"
+    },
+    {
+      "match_id": "2026-05-11T14-02-56Z-ea929b",
+      "shard": "test/dataset_00006.tar",
+      "start": 6320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6358,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-11T14-02-56Z-ea929b__s6320"
+    },
+    {
+      "match_id": "2026-05-11T15-55-44Z-189dad",
+      "shard": "test/dataset_00007.tar",
+      "start": 5840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5878,
+      "n_players": 4,
+      "player_ids": [
+        357,
+        361,
+        362,
+        363
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-11T15-55-44Z-189dad__s5840"
+    },
+    {
+      "match_id": "2026-05-12T05-37-07Z-d83e77",
+      "shard": "test/dataset_00008.tar",
+      "start": 5200,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5238,
+      "n_players": 4,
+      "player_ids": [
+        526,
+        530,
+        531,
+        532
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-12T05-37-07Z-d83e77__s5200"
+    },
+    {
+      "match_id": "2026-05-13T18-00-40Z-71cb6b",
+      "shard": "test/dataset_00009.tar",
+      "start": 7600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7638,
+      "n_players": 4,
+      "player_ids": [
+        267,
+        271,
+        272,
+        273
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-13T18-00-40Z-71cb6b__s7600"
+    },
+    {
+      "match_id": "2026-05-13T18-55-40Z-5ff10f",
+      "shard": "test/dataset_00010.tar",
+      "start": 6640,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6678,
+      "n_players": 4,
+      "player_ids": [
+        301,
+        305,
+        306,
+        307
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T18-55-40Z-5ff10f__s6640"
+    },
+    {
+      "match_id": "2026-05-13T20-32-47Z-e88a9e",
+      "shard": "test/dataset_00011.tar",
+      "start": 6720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6758,
+      "n_players": 4,
+      "player_ids": [
+        321,
+        325,
+        326,
+        327
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T20-32-47Z-e88a9e__s6720"
+    },
+    {
+      "match_id": "2026-05-13T21-34-58Z-8de141",
+      "shard": "test/dataset_00012.tar",
+      "start": 5200,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5238,
+      "n_players": 4,
+      "player_ids": [
+        337,
+        341,
+        342,
+        343
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T21-34-58Z-8de141__s5200"
+    },
+    {
+      "match_id": "2026-05-13T23-29-01Z-52ee67",
+      "shard": "test/dataset_00013.tar",
+      "start": 4880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4918,
+      "n_players": 4,
+      "player_ids": [
+        417,
+        421,
+        422,
+        423
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-13T23-29-01Z-52ee67__s4880"
+    },
+    {
+      "match_id": "2026-05-14T03-11-22Z-090bf8",
+      "shard": "test/dataset_00014.tar",
+      "start": 6000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6038,
+      "n_players": 4,
+      "player_ids": [
+        516,
+        520,
+        521,
+        522
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T03-11-22Z-090bf8__s6000"
+    },
+    {
+      "match_id": "2026-05-14T03-59-16Z-82019b",
+      "shard": "test/dataset_00015.tar",
+      "start": 6800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6838,
+      "n_players": 4,
+      "player_ids": [
+        470,
+        474,
+        475,
+        476
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T03-59-16Z-82019b__s6800"
+    },
+    {
+      "match_id": "2026-05-14T04-28-19Z-6cdc25",
+      "shard": "test/dataset_00016.tar",
+      "start": 6320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6358,
+      "n_players": 4,
+      "player_ids": [
+        260,
+        264,
+        265,
+        266
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T04-28-19Z-6cdc25__s6320"
+    },
+    {
+      "match_id": "2026-05-14T05-26-09Z-9b8807",
+      "shard": "test/dataset_00017.tar",
+      "start": 6160,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6198,
+      "n_players": 4,
+      "player_ids": [
+        306,
+        310,
+        311,
+        312
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T05-26-09Z-9b8807__s6160"
+    },
+    {
+      "match_id": "2026-05-14T06-22-31Z-04ba16",
+      "shard": "test/dataset_00018.tar",
+      "start": 6800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6838,
+      "n_players": 4,
+      "player_ids": [
+        340,
+        344,
+        345,
+        346
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T06-22-31Z-04ba16__s6800"
+    },
+    {
+      "match_id": "2026-05-14T06-43-39Z-49fc7e",
+      "shard": "test/dataset_00019.tar",
+      "start": 5920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5958,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T06-43-39Z-49fc7e__s5920"
+    },
+    {
+      "match_id": "2026-05-14T07-15-40Z-cc6ba1",
+      "shard": "test/dataset_00020.tar",
+      "start": 6160,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6198,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T07-15-40Z-cc6ba1__s6160"
+    },
+    {
+      "match_id": "2026-05-14T12-57-27Z-245393",
+      "shard": "test/dataset_00021.tar",
+      "start": 5920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5958,
+      "n_players": 4,
+      "player_ids": [
+        518,
+        522,
+        523,
+        524
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T12-57-27Z-245393__s5920"
+    },
+    {
+      "match_id": "2026-05-14T13-09-02Z-b9bf35",
+      "shard": "test/dataset_00022.tar",
+      "start": 6000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6038,
+      "n_players": 4,
+      "player_ids": [
+        457,
+        461,
+        462,
+        463
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.275,
+      "clip_id": "2026-05-14T13-09-02Z-b9bf35__s6000"
+    },
+    {
+      "match_id": "2026-05-14T14-45-28Z-bbd18a",
+      "shard": "test/dataset_00023.tar",
+      "start": 6720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6758,
+      "n_players": 4,
+      "player_ids": [
+        553,
+        557,
+        558,
+        559
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-14T14-45-28Z-bbd18a__s6720"
+    },
+    {
+      "match_id": "2026-05-14T16-20-09Z-dfeb76",
+      "shard": "test/dataset_00024.tar",
+      "start": 8000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8038,
+      "n_players": 4,
+      "player_ids": [
+        297,
+        301,
+        302,
+        303
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T16-20-09Z-dfeb76__s8000"
+    },
+    {
+      "match_id": "2026-05-14T17-12-55Z-c884a0",
+      "shard": "test/dataset_00025.tar",
+      "start": 6320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6358,
+      "n_players": 4,
+      "player_ids": [
+        341,
+        345,
+        346,
+        347
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T17-12-55Z-c884a0__s6320"
+    },
+    {
+      "match_id": "2026-05-14T19-52-11Z-2d848b",
+      "shard": "test/dataset_00026.tar",
+      "start": 6880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6918,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.2,
+      "clip_id": "2026-05-14T19-52-11Z-2d848b__s6880"
+    },
+    {
+      "match_id": "2026-05-14T20-13-00Z-9c0ecf",
+      "shard": "test/dataset_00027.tar",
+      "start": 6720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6758,
+      "n_players": 4,
+      "player_ids": [
+        392,
+        396,
+        397,
+        398
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T20-13-00Z-9c0ecf__s6720"
+    },
+    {
+      "match_id": "2026-05-14T21-15-36Z-36d97e",
+      "shard": "test/dataset_00028.tar",
+      "start": 6560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6598,
+      "n_players": 4,
+      "player_ids": [
+        485,
+        489,
+        490,
+        491
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T21-15-36Z-36d97e__s6560"
+    },
+    {
+      "match_id": "2026-05-14T22-02-54Z-867f88",
+      "shard": "test/dataset_00029.tar",
+      "start": 5600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5638,
+      "n_players": 4,
+      "player_ids": [
+        535,
+        539,
+        540,
+        541
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-14T22-02-54Z-867f88__s5600"
+    },
+    {
+      "match_id": "2026-05-14T22-34-33Z-a2015e",
+      "shard": "test/dataset_00030.tar",
+      "start": 6000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6038,
+      "n_players": 4,
+      "player_ids": [
+        596,
+        600,
+        601,
+        602
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T22-34-33Z-a2015e__s6000"
+    },
+    {
+      "match_id": "2026-05-14T23-00-48Z-f2f4f5",
+      "shard": "test/dataset_00031.tar",
+      "start": 6720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6758,
+      "n_players": 4,
+      "player_ids": [
+        440,
+        444,
+        445,
+        446
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-14T23-00-48Z-f2f4f5__s6720"
+    },
+    {
+      "match_id": "2026-05-14T23-36-17Z-695130",
+      "shard": "test/dataset_00032.tar",
+      "start": 6400,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6438,
+      "n_players": 4,
+      "player_ids": [
+        431,
+        435,
+        436,
+        437
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-36-17Z-695130__s6400"
+    },
+    {
+      "match_id": "2026-05-14T23-55-04Z-91d317",
+      "shard": "test/dataset_00033.tar",
+      "start": 6720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6758,
+      "n_players": 4,
+      "player_ids": [
+        582,
+        586,
+        587,
+        588
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-14T23-55-04Z-91d317__s6720"
+    },
+    {
+      "match_id": "2026-05-15T00-56-25Z-a03e37",
+      "shard": "test/dataset_00034.tar",
+      "start": 6800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6838,
+      "n_players": 4,
+      "player_ids": [
+        464,
+        468,
+        469,
+        470
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T00-56-25Z-a03e37__s6800"
+    },
+    {
+      "match_id": "2026-05-15T00-59-32Z-91dbec",
+      "shard": "test/dataset_00035.tar",
+      "start": 7600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7638,
+      "n_players": 4,
+      "player_ids": [
+        487,
+        491,
+        492,
+        493
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T00-59-32Z-91dbec__s7600"
+    },
+    {
+      "match_id": "2026-05-15T01-16-25Z-9e3385",
+      "shard": "test/dataset_00036.tar",
+      "start": 5520,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5558,
+      "n_players": 4,
+      "player_ids": [
+        281,
+        285,
+        286,
+        287
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.15,
+      "clip_id": "2026-05-15T01-16-25Z-9e3385__s5520"
+    },
+    {
+      "match_id": "2026-05-15T03-16-38Z-bfc2f9",
+      "shard": "test/dataset_00037.tar",
+      "start": 5760,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5798,
+      "n_players": 4,
+      "player_ids": [
+        358,
+        362,
+        363,
+        364
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-16-38Z-bfc2f9__s5760"
+    },
+    {
+      "match_id": "2026-05-15T03-19-27Z-ab6c7e",
+      "shard": "test/dataset_00038.tar",
+      "start": 6320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6358,
+      "n_players": 4,
+      "player_ids": [
+        311,
+        315,
+        316,
+        317
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-19-27Z-ab6c7e__s6320"
+    },
+    {
+      "match_id": "2026-05-15T03-33-40Z-d01d8f",
+      "shard": "test/dataset_00039.tar",
+      "start": 6480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6518,
+      "n_players": 4,
+      "player_ids": [
+        334,
+        338,
+        339,
+        340
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-33-40Z-d01d8f__s6480"
+    },
+    {
+      "match_id": "2026-05-15T03-38-45Z-0f81df",
+      "shard": "test/dataset_00040.tar",
+      "start": 8320,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8358,
+      "n_players": 4,
+      "player_ids": [
+        333,
+        337,
+        338,
+        339
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-38-45Z-0f81df__s8320"
+    },
+    {
+      "match_id": "2026-05-15T03-56-59Z-e3a44c",
+      "shard": "test/dataset_00041.tar",
+      "start": 7120,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7158,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T03-56-59Z-e3a44c__s7120"
+    },
+    {
+      "match_id": "2026-05-15T03-58-02Z-f42fe4",
+      "shard": "test/dataset_00042.tar",
+      "start": 4720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 4758,
+      "n_players": 4,
+      "player_ids": [
+        353,
+        357,
+        358,
+        359
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-15T03-58-02Z-f42fe4__s4720"
+    },
+    {
+      "match_id": "2026-05-15T05-52-52Z-1b82dd",
+      "shard": "test/dataset_00042.tar",
+      "start": 6080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6118,
+      "n_players": 4,
+      "player_ids": [
+        380,
+        384,
+        385,
+        386
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-52-52Z-1b82dd__s6080"
+    },
+    {
+      "match_id": "2026-05-15T05-59-49Z-565a4f",
+      "shard": "test/dataset_00043.tar",
+      "start": 7200,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7238,
+      "n_players": 4,
+      "player_ids": [
+        398,
+        402,
+        403,
+        404
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-15T05-59-49Z-565a4f__s7200"
+    },
+    {
+      "match_id": "2026-05-15T14-14-24Z-09c432",
+      "shard": "test/dataset_00044.tar",
+      "start": 5840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5878,
+      "n_players": 4,
+      "player_ids": [
+        258,
+        262,
+        263,
+        264
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.35,
+      "clip_id": "2026-05-15T14-14-24Z-09c432__s5840"
+    },
+    {
+      "match_id": "2026-05-29T18-15-24Z-2b37eb",
+      "shard": "test/dataset_00045.tar",
+      "start": 6560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6598,
+      "n_players": 4,
+      "player_ids": [
+        280,
+        284,
+        285,
+        286
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-15-24Z-2b37eb__s6560"
+    },
+    {
+      "match_id": "2026-05-29T18-17-39Z-fb68d7",
+      "shard": "test/dataset_00046.tar",
+      "start": 6720,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6758,
+      "n_players": 4,
+      "player_ids": [
+        302,
+        306,
+        307,
+        308
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-29T18-17-39Z-fb68d7__s6720"
+    },
+    {
+      "match_id": "2026-05-29T18-26-12Z-ed1ca9",
+      "shard": "test/dataset_00047.tar",
+      "start": 6480,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6518,
+      "n_players": 4,
+      "player_ids": [
+        295,
+        299,
+        300,
+        301
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-12Z-ed1ca9__s6480"
+    },
+    {
+      "match_id": "2026-05-29T18-26-16Z-a78ba5",
+      "shard": "test/dataset_00048.tar",
+      "start": 5840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 5878,
+      "n_players": 4,
+      "player_ids": [
+        331,
+        335,
+        336,
+        337
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-26-16Z-a78ba5__s5840"
+    },
+    {
+      "match_id": "2026-05-29T18-50-47Z-6448b3",
+      "shard": "test/dataset_00049.tar",
+      "start": 7520,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7558,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T18-50-47Z-6448b3__s7520"
+    },
+    {
+      "match_id": "2026-05-29T21-26-09Z-fa4c61",
+      "shard": "test/dataset_00050.tar",
+      "start": 8800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8838,
+      "n_players": 4,
+      "player_ids": [
+        394,
+        398,
+        399,
+        400
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-29T21-26-09Z-fa4c61__s8800"
+    },
+    {
+      "match_id": "2026-05-30T01-54-01Z-16c3a0",
+      "shard": "test/dataset_00051.tar",
+      "start": 9600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 9638,
+      "n_players": 4,
+      "player_ids": [
+        494,
+        498,
+        499,
+        500
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T01-54-01Z-16c3a0__s9600"
+    },
+    {
+      "match_id": "2026-05-30T02-02-12Z-b25fb4",
+      "shard": "test/dataset_00052.tar",
+      "start": 8240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8278,
+      "n_players": 4,
+      "player_ids": [
+        481,
+        485,
+        486,
+        487
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-02-12Z-b25fb4__s8240"
+    },
+    {
+      "match_id": "2026-05-30T02-59-38Z-866559",
+      "shard": "test/dataset_00053.tar",
+      "start": 7920,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7958,
+      "n_players": 4,
+      "player_ids": [
+        486,
+        490,
+        491,
+        492
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T02-59-38Z-866559__s7920"
+    },
+    {
+      "match_id": "2026-05-30T03-59-33Z-d170b2",
+      "shard": "test/dataset_00054.tar",
+      "start": 6800,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6838,
+      "n_players": 4,
+      "player_ids": [
+        512,
+        516,
+        517,
+        518
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T03-59-33Z-d170b2__s6800"
+    },
+    {
+      "match_id": "2026-05-30T04-09-19Z-e64537",
+      "shard": "test/dataset_00055.tar",
+      "start": 8880,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8918,
+      "n_players": 4,
+      "player_ids": [
+        591,
+        595,
+        596,
+        597
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T04-09-19Z-e64537__s8880"
+    },
+    {
+      "match_id": "2026-05-30T06-08-38Z-efbe60",
+      "shard": "test/dataset_00056.tar",
+      "start": 7040,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7078,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-08-38Z-efbe60__s7040"
+    },
+    {
+      "match_id": "2026-05-30T06-53-38Z-33fb48",
+      "shard": "test/dataset_00057.tar",
+      "start": 7600,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7638,
+      "n_players": 4,
+      "player_ids": [
+        282,
+        286,
+        287,
+        288
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-30T06-53-38Z-33fb48__s7600"
+    },
+    {
+      "match_id": "2026-05-30T07-07-44Z-20b6c6",
+      "shard": "test/dataset_00058.tar",
+      "start": 10560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 10598,
+      "n_players": 4,
+      "player_ids": [
+        296,
+        300,
+        301,
+        302
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T07-07-44Z-20b6c6__s10560"
+    },
+    {
+      "match_id": "2026-05-30T08-42-08Z-2a5fa6",
+      "shard": "test/dataset_00059.tar",
+      "start": 6000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 6038,
+      "n_players": 4,
+      "player_ids": [
+        404,
+        408,
+        409,
+        410
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-42-08Z-2a5fa6__s6000"
+    },
+    {
+      "match_id": "2026-05-30T08-52-57Z-7c78d9",
+      "shard": "test/dataset_00060.tar",
+      "start": 8080,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8118,
+      "n_players": 4,
+      "player_ids": [
+        343,
+        347,
+        348,
+        349
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-30T08-52-57Z-7c78d9__s8080"
+    },
+    {
+      "match_id": "2026-05-08T20-37-10Z-5f298d",
+      "shard": "test/dataset_00000.tar",
+      "start": 8000,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8038,
+      "n_players": 4,
+      "player_ids": [
+        347,
+        351,
+        352,
+        353
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-08T20-37-10Z-5f298d__s8000"
+    },
+    {
+      "match_id": "2026-05-09T10-15-51Z-b7fd20",
+      "shard": "test/dataset_00001.tar",
+      "start": 9040,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 9078,
+      "n_players": 4,
+      "player_ids": [
+        328,
+        332,
+        333,
+        334
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-09T10-15-51Z-b7fd20__s9040"
+    },
+    {
+      "match_id": "2026-05-10T01-25-13Z-fdcbf9",
+      "shard": "test/dataset_00002.tar",
+      "start": 10240,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 10278,
+      "n_players": 4,
+      "player_ids": [
+        480,
+        484,
+        485,
+        486
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T01-25-13Z-fdcbf9__s10240"
+    },
+    {
+      "match_id": "2026-05-10T09-50-31Z-8f49f2",
+      "shard": "test/dataset_00003.tar",
+      "start": 7840,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7878,
+      "n_players": 4,
+      "player_ids": [
+        501,
+        505,
+        506,
+        507
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-10T09-50-31Z-8f49f2__s7840"
+    },
+    {
+      "match_id": "2026-05-10T23-26-14Z-67db4f",
+      "shard": "test/dataset_00004.tar",
+      "start": 9280,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 9318,
+      "n_players": 4,
+      "player_ids": [
+        588,
+        592,
+        593,
+        594
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-10T23-26-14Z-67db4f__s9280"
+    },
+    {
+      "match_id": "2026-05-11T05-41-36Z-fd4f85",
+      "shard": "test/dataset_00005.tar",
+      "start": 7360,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 7398,
+      "n_players": 4,
+      "player_ids": [
+        411,
+        415,
+        416,
+        417
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.075,
+      "clip_id": "2026-05-11T05-41-36Z-fd4f85__s7360"
+    },
+    {
+      "match_id": "2026-05-11T14-02-56Z-ea929b",
+      "shard": "test/dataset_00006.tar",
+      "start": 9040,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 9078,
+      "n_players": 4,
+      "player_ids": [
+        309,
+        313,
+        314,
+        315
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.1,
+      "clip_id": "2026-05-11T14-02-56Z-ea929b__s9040"
+    },
+    {
+      "match_id": "2026-05-11T15-55-44Z-189dad",
+      "shard": "test/dataset_00007.tar",
+      "start": 8560,
+      "clip_len": 118,
+      "n_context_frames": 38,
+      "generated_start": 8598,
+      "n_players": 4,
+      "player_ids": [
+        357,
+        361,
+        362,
+        363
+      ],
+      "fps": 20.0,
+      "lag_sec": 8.05,
+      "clip_id": "2026-05-11T15-55-44Z-189dad__s8560"
+    }
+  ]
+}

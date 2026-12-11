@@ -1,0 +1,13 @@
+# Rocket League dataset configuration (train/ and test/ splits).
+defaults:
+  - /actions@actions: rocket_league
+  - _self_
+
+train_index: null
+test_index: null
+shard_root: null
+
+n_players: 1
+target_fps: 20
+frame_size: null
+exclude_replays: false

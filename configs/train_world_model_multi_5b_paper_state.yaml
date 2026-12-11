@@ -1,0 +1,33 @@
+# Four-player 5B Rocket League world model with shared physical world state (DONK teacher).
+defaults:
+  - train_world_model
+  - override /model: multi_wrapper_world_model
+  - override /model/latent_world_model@model.architecture.config.wm_config: 5b
+  - override /dataset: rocket_league
+  - _self_
+
+dataset:
+  n_players: 4
+
+wandb:
+  name: donk_rl_mp_5b
+  group: donk_rl
+
+optim:
+  model_ema_decay: 0.999
+  max_grad_norm: 1.0
+
+model:
+  architecture:
+    config:
+      player_action_mode: concat
+      wm_config:
+        video:
+          timesteps: 80
+        n_context_frames: 78
+        state_stream_enabled: true
+        state_norm:
+          ball_mean: [0.008435, 0.065771, 0.270732, -0.000419, 0.004009, -0.000498, -0.001284, 0.011048, 0.001136, -0.022948, 0.016481, 0.007127, -0.010552, 0.004216, 0.007954]
+          ball_std: [0.531270, 0.681135, 0.213666, 0.144578, 0.187970, 0.084426, 0.583828, 0.577102, 0.570940, 0.584436, 0.568866, 0.577908, 0.528598, 0.447802, 0.460064]
+          car_mean: [0.008255, 0.034175, 0.051803, 0.000464, 0.011117, -0.000557, -0.000760, 0.026313, 0.031390, -0.025473, -0.002484, -0.002614, -0.002768, -0.005445, 0.002138]
+          car_std: [0.523874, 0.607242, 0.104110, 0.401013, 0.496027, 0.107148, 0.646807, 0.705405, 0.286994, 0.699381, 0.642944, 0.311171, 0.285958, 0.273418, 0.280780]

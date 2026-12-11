@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.pixi/
+.venv/
+dist/
+build/
+weights/
+eval_out/
+outputs/
+multirun/
+wandb/
+*.pth
+*.pt
+*.safetensors
+.DS_Store
+# Internal release helpers (kept local, not pushed)
+leak_terms.txt
+release.env

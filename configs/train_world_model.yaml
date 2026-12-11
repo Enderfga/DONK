@@ -1,0 +1,91 @@
+# Base world-model training configuration.
+defaults:
+  - _self_
+  - model: latent_world_model
+  - dataset: rocket_league
+
+actions: ${dataset.actions}
+
+wandb:
+  entity: null
+  project: donk-world-model
+  name: world_model
+  group: null
+  mode: online  # "disabled" to turn off, "offline" to log locally only
+
+run:
+  seed: 28
+  steps: 250_001
+  batch_size: 1
+  checkpoint_every: "10%"
+  checkpoint_keep_recent: 1
+  checkpoint_keep_permanent_every: -1
+  log_every: "1%"
+  output_dir: "train_world_model_logs"
+  compile: false
+  continue_from: null
+  finetune_from: null
+  reset_flow_map_head: false
+
+dataloader:
+  num_workers: 6
+  shuffle_buffer_size: 100
+
+validation:
+  batch_size: null
+  val_first: true
+  val_n_samples: 1024
+  val_every: "2%"
+  downstream_val_every: "10%"  # how often to run the world-model metrics eval
+
+opd:
+  enabled: false
+  rollout_frames: 4
+  rollout_frames_min: null
+  grad_frames: 1
+  segments: 3              # AnyFlow's three-segment shortcut, zero re-noising
+  detach_first_segment: true
+  cotrain_forward_kl: true # keep the Stage-1 loss mixed in (the reference trainer's default)
+  cotrain_window: null
+  discriminator_every: 1
+  discriminator_lr: null
+  teacher_checkpoint: null
+  dmd_state_weight: 1.0
+  traj_align_weight: 0.0
+  traj_teacher_steps: 8
+  traj_schedule_type: linear_quadratic
+  readout_weight: 0.0
+  readout_probe: null
+  readout_start_step: 0
+
+optim:
+  max_grad_norm: 1.0
+  model_ema_offload: false
+  zero_optimizer: false
+  optimizer:
+    lr: 1e-4
+    betas: [0.9, 0.99]
+    weight_decay: 0.1
+  scheduler:
+    warmup_steps: 1000
+    constant_steps: 0
+    decay_steps: 0
+    min_lr: 1e-6
+  model_ema_decay: 0.9999
+
+world_model_metrics:
+  _target_: donk.training.metrics.world_model_metrics.WorldModelMetricsConfig
+  _convert_: all
+  inference:
+    schedule_type: linear
+    noise_level: 0.0
+  num_samples: 2048
+  per_device_batch_size: ${run.batch_size}
+  n_context_frames: 38
+  num_unrolled_frames: 20
+  drift_metric_frames: 20
+  fdd_slice_frames: 10
+  eval_temporal_downsampling: null
+  compile: ${run.compile}
+  dino_max_chunk_size: 128
+  num_viz_samples: 8

@@ -1,0 +1,34 @@
+# Two-player 5B Counter-Strike 2 world model with shared 10-player state (DONK teacher).
+defaults:
+  - train_world_model
+  - override /model: multi_wrapper_world_model
+  - override /model/latent_world_model@model.architecture.config.wm_config: 5b
+  - override /dataset: opencs2
+  - _self_
+
+dataset:
+  n_players: 2
+
+wandb:
+  name: donk_cs2_mp_5b
+  group: donk_cs2
+
+optim:
+  model_ema_decay: 0.999
+  max_grad_norm: 1.0
+
+model:
+  architecture:
+    config:
+      player_action_mode: local
+      player_order_binding: true
+      wm_config:
+        video:
+          height: 576
+          width: 1024
+          fps: 30
+        state_stream_enabled: true
+        state_schema: cs2
+        state_norm:
+          player_mean: [-131.249619, 1076.795288, 1.050419, 1.982616, 10.173511, 0.145441, 0.019110, -0.043883, 1.531983, 68.316338, 64.151207, 0.750532, 0.050160, 0.134477, 0.099586, 0.024874, 0.323791, 0.081209, 0.086595]
+          player_std: [930.487244, 1024.495972, 61.865227, 88.083794, 85.984146, 47.666401, 0.631086, 0.590124, 8.938484, 43.565895, 45.803226, 0.432709, 0.215984, 0.342275, 0.302340, 0.154468, 0.467213, 0.269559, 0.276390]

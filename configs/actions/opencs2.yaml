@@ -1,0 +1,17 @@
+# Counter-Strike 2 action vocabulary (13 binary keys at 30 FPS).
+target_fps: 30
+source_fps: 30
+valid_keys:
+  - attack
+  - attack2
+  - back
+  - duck
+  - forward
+  - jump
+  - look_at_weapon
+  - move_left
+  - move_right
+  - reload
+  - score
+  - speed
+  - use

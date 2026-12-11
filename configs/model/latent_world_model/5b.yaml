@@ -1,0 +1,6 @@
+# 5B-parameter DONK diffusion transformer backbone (4096 dim, 16 layers, GQA 32/8).
+hidden_dim: 4096
+n_head: 32
+n_kv_head: 8
+n_layers: 16
+time_attention_every: 4
