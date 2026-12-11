@@ -1,0 +1,46 @@
+.afig { position: relative; width: 100%; container-type: inline-size; border-radius: 16px; overflow: hidden; background: #fff;
+  border: 1px solid var(--line, #e0e5e9); box-shadow: 0 1px 2px rgba(10, 30, 50, .06), 0 24px 48px -36px rgba(10, 30, 50, .45); }
+.afig-base { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.afig-v { position: absolute; object-fit: cover; display: block; background: #1d2a33; }
+.afig-badge { position: absolute; display: block; pointer-events: none; }
+
+/* method walkthrough */
+.amethod { display: grid; grid-template-columns: minmax(0, 1fr) 248px; gap: 18px; align-items: start; }
+.afig-spot { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; transition: opacity .5s; }
+.afig-spot rect.hole, .afig-spot rect.ring { transition: x .7s cubic-bezier(.65, 0, .35, 1), y .7s cubic-bezier(.65, 0, .35, 1), width .7s cubic-bezier(.65, 0, .35, 1), height .7s cubic-bezier(.65, 0, .35, 1); }
+.afig-spot rect.ring { fill: none; stroke: #2b6fd6; stroke-width: .28; vector-effect: non-scaling-stroke; stroke-width: 2px; }
+.afig-full .afig-spot { opacity: 0; }
+
+.afig-noise i { position: absolute; border-radius: 18%; opacity: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2' seed='3'/><feColorMatrix values='.45 .45 .45 0 .05 .45 .45 .45 0 .05 .45 .45 .45 0 .08 0 0 0 0 1'/></filter><rect width='40' height='40' filter='url(%23n)'/></svg>"); background-size: 300% 300%; }
+.afig-noise.run i { animation: afigDenoise 4.6s ease-in-out infinite; }
+@keyframes afigDenoise {
+  0% { opacity: 0; background-position: 0 0; } 8% { opacity: .95; background-position: 30% 60%; } 30% { opacity: .9; background-position: 70% 20%; }
+  70% { opacity: 0; background-position: 100% 100%; } 100% { opacity: 0; }
+}
+
+.afig-track { position: absolute; left: 0; right: 0; height: 0; pointer-events: none; }
+.afig-track i { position: absolute; top: 0; width: 1.25cqw; height: 1.25cqw; margin: -.62cqw 0 0 -.62cqw; border-radius: 50%; opacity: 0;
+  background: #e8890c; box-shadow: 0 0 0 .35cqw rgba(232, 137, 12, .25), 0 0 1.4cqw rgba(232, 137, 12, .7); }
+.afig-track.run .one { animation: afigOne 4.6s cubic-bezier(.65, 0, .35, 1) infinite; }
+.afig-track.run .half { animation: afigHalf 4.6s cubic-bezier(.65, 0, .35, 1) infinite; background: #c76f00; }
+@keyframes afigOne { 0%, 6% { left: var(--x0); opacity: 0; } 10% { opacity: 1; } 40% { left: var(--x1); opacity: 1; } 48%, 100% { left: var(--x1); opacity: 0; } }
+@keyframes afigHalf { 0%, 50% { left: var(--x0); opacity: 0; } 54% { opacity: 1; } 68%, 72% { left: var(--xm); opacity: 1; } 88% { left: var(--x1); opacity: 1; } 96%, 100% { left: var(--x1); opacity: 0; } }
+
+.amethod-steps ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.amethod-steps ol button { all: unset; box-sizing: border-box; position: relative; overflow: hidden; display: grid; grid-template-columns: 26px 1fr; gap: 10px; width: 100%;
+  padding: 10px 12px; border-radius: 12px; cursor: pointer; border: 1px solid transparent; transition: background .3s, border-color .3s; }
+.amethod-steps b { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #6b7682; background: #eef2f6; transition: background .3s, color .3s; }
+.amethod-steps strong { display: block; font-size: 14px; color: #23303c; margin-top: 2px; }
+.amethod-steps small { display: block; font-size: 12.5px; line-height: 1.45; color: #6b7682; max-height: 0; opacity: 0; overflow: hidden; transition: max-height .4s, opacity .4s, margin .4s; }
+.amethod-steps li.on button { background: #fff; border-color: rgba(43, 111, 214, .28); box-shadow: 0 10px 26px -20px rgba(10, 30, 50, .5); }
+.amethod-steps li.on b { background: #2b6fd6; color: #fff; }
+.amethod-steps li.on small { max-height: 60px; opacity: 1; margin-top: 3px; }
+.amethod-steps em { position: absolute; left: 0; bottom: 0; height: 2px; background: #2b6fd6; animation: afigProg linear forwards; }
+@keyframes afigProg { from { width: 0; } to { width: 100%; } }
+.amethod-ctrl { display: flex; gap: 8px; margin-top: 12px; }
+.amethod-ctrl button { border: 1px solid rgba(20, 40, 60, .16); background: #fff; border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 13px; cursor: pointer; }
+.amethod-ctrl button.on { background: #2b6fd6; border-color: #2b6fd6; color: #fff; }
+@media (max-width: 900px) { .amethod { grid-template-columns: 1fr; } .amethod-steps ol { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .amethod-steps ol { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .afig-noise.run i, .afig-track.run i { animation: none; } }

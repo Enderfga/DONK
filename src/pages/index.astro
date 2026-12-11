@@ -1,0 +1,250 @@
+---
+import '../styles/global.css';
+import Seo from '../components/Seo.astro';
+import '../styles/page.css';
+import Hero from '../components/Hero';
+import SyncGrid from '../components/SyncGrid';
+import AnimTeaser from '../components/AnimTeaser';
+import AnimMethod from '../components/AnimMethod';
+import teaserAnim from '../data/teaser_anim.json';
+import methodAnim from '../data/method_anim.json';
+import Citation from '../components/Citation';
+import paper from '../data/paper.json';
+import results from '../data/results.json';
+import { asset } from '../lib/assets';
+import mulishFontUrl from '../assets/Mulish-Variable.woff2?url';
+
+// hero wall: single generated views of the one-step model, cut from four one-minute rollouts
+const heroTiles = [0, 1, 2, 3].flatMap(c => [0, 1, 2, 3, 4, 5].map(k => ({ video: `media/hero/h${c}${k}.mp4`, poster: `media/hero/h${c}${k}.webp` })))
+  .sort((a, b) => a.video.slice(-6, -5).localeCompare(b.video.slice(-6, -5)));
+
+// results: best and second best per column inside each block
+type Row = { name: string; steps: string; ours: boolean; v: Record<string, number | null> };
+const cols = results.columns;
+const blocks = results.blocks.map(b => {
+  const rows = b.rows as Row[];
+  const rank: Record<string, number[]> = {};
+  cols.forEach(c => {
+    const vals = rows.map(r => r.v[c.key]).filter((x): x is number => x !== null);
+    const uniq = [...new Set(vals)].sort((x, y) => c.better === 'lower' ? x - y : y - x);
+    rank[c.key] = rows.map(r => r.v[c.key] === null ? 0 : uniq.indexOf(r.v[c.key] as number) + 1);
+  });
+  return { ...b, rows: rows.map((r, i) => ({ ...r, cells: cols.map(c => ({ v: r.v[c.key], place: rank[c.key][i] })) })) };
+});
+const fmt = (v: number | null) => v === null ? '–' : (Math.abs(v) >= 100 ? v.toFixed(1) : v >= 10 ? v.toFixed(2) : v.toFixed(3));
+
+const pageUrl = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site).href : import.meta.env.BASE_URL;
+const ogImage = Astro.site ? new URL(asset('brand/og.jpg'), Astro.site).href : asset('brand/og.jpg');
+const home = (paper as { home?: { label: string; url: string } }).home;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c1418" />
+    <link rel="icon" type="image/png" href={asset('brand/favicon-64.png')} />
+    <link rel="apple-touch-icon" href={asset('brand/favicon.png')} />
+    <title>{paper.title}</title>
+    <meta name="description" content={paper.description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:title" content={paper.title} />
+    <meta property="og:description" content={paper.description} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={paper.title} />
+    <meta name="twitter:description" content={paper.tagline} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@800&display=swap" />
+    <link rel="preload" href={mulishFontUrl} as="font" type="font/woff2" crossorigin />
+    <Seo paper={paper} ogImage={ogImage} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="site-header">
+      <div class="brand-group">
+        {home && <a class="home-link" href={home.url} aria-label={`${home.label}, homepage`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.2 12 4l8.5 7.2" /><path d="M6 9.6V20h12V9.6" /></svg><span>{home.label}</span></a>}
+        {home && <span class="brand-sep" aria-hidden="true"></span>}
+        <a class="wordmark" href="#home" aria-label="DONK home"><img src={asset('brand/donk-mark-96.png')} alt="" /><b>DONK</b></a>
+      </div>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#overview">Overview</a><a href="#method">Method</a><a href="#results">Results</a><a href="#comparison">Comparisons</a><a href="#minute">One minute</a><a href="#editing">Editing</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><i></i><i></i><i></i></button>
+    </header>
+    <main id="main">
+      <div id="home"><Hero tiles={heroTiles} title={paper.title} paperUrl={paper.paperPath ? (paper.paperPath.startsWith('http') ? paper.paperPath : asset(paper.paperPath)) : undefined} datasetUrl={paper.datasetUrl || undefined} codeUrl={paper.codeUrl} weightsUrl={paper.weightsUrl} demoUrl={paper.demoUrl || undefined} client:load /></div>
+
+      <div class="paper-body">
+        <section id="overview" class="block">
+          <div class="wide-width">
+            <div class="head-row reveal">
+              <div><h2>Overview</h2></div>
+              <p>Every player's view is generated together with one shared row of entity states, which can be read and edited at every step.</p>
+            </div>
+            <div class="reveal"><AnimTeaser client:visible layout={teaserAnim} dir="media/teaser" label="DONK teaser: four player views of one world linked to their cars, a kick written into the ball state, one-step rollouts at 10, 30 and 60 seconds, and two Counter-Strike 2 views" /></div>
+          </div>
+        </section>
+
+        <section id="method" class="block band">
+          <div class="wide-width">
+            <div class="head-row reveal">
+              <div><h2>Method</h2></div>
+              <p>Views and entity tokens are denoised together, and distillation carries the state into a one-step student.</p>
+            </div>
+            <div class="reveal"><AnimMethod client:visible layout={methodAnim} dir="media/method" label="DONK method: shared-state diffusion and two-stage shared-state distillation" /></div>
+          </div>
+        </section>
+
+        <section id="results" class="block">
+          <div class="content-width">
+            <div class="head-row reveal">
+              <div><h2>Results</h2></div>
+              <p>Four-player Rocket League against multiplayer world models, best in each column marked.</p>
+            </div>
+            <div class="rt-tabs reveal">
+              {blocks.map((b, i) => <input type="radio" name="res-block" id={`res-${b.key}`} class={`res-radio res-radio-${b.key}`} checked={i === 0} />)}
+              <div class="res-tablist" role="tablist" aria-label="Block">
+                {blocks.map(b => <label for={`res-${b.key}`} class={`res-tab res-tab-${b.key}`}>{b.label}</label>)}
+              </div>
+              {blocks.map(b => <div class={`res-board res-board-${b.key}`}>
+                <table class="res-table">
+                  <thead><tr><th>Method</th><th>Steps</th>{cols.map(c => <th>{c.label}<small>{c.better === 'lower' ? '↓' : '↑'}</small></th>)}</tr></thead>
+                  <tbody>{b.rows.map(r => <tr class={r.ours ? 'ours' : ''}><td>{r.name}</td><td>{r.steps || '–'}</td>{r.cells.map(c => <td class={c.place === 1 ? 'p1' : c.place === 2 ? 'p2' : ''}>{fmt(c.v)}</td>)}</tr>)}</tbody>
+                </table>
+              </div>)}
+            </div>
+            <p class="bars-note">{results.note}</p>
+          </div>
+        </section>
+
+        <section id="comparison" class="block band">
+          <div class="wide-width">
+            <div class="head-row reveal">
+              <div><h2>Comparisons</h2></div>
+              <p>Side-by-side against each baseline from the same context and actions; compare cross-view consistency and ball motion against the recording.</p>
+            </div>
+            <SyncGrid client:visible id="cmp" pattern="media/compare/c{clip}_{col}_hd.mp4"
+              clips={[
+                { key: '002', label: 'Clip 1', note: 'Watch cross-view consistency: MIRA and Solaris† collapse the four player views into near-duplicate perspectives, while DONK keeps all four cameras distinct and aligned with the recording.' },
+                { key: '005', label: 'Clip 2', note: 'Watch the aerial ball and car contacts across all four views: baselines lose the ball or diverge between players, while DONK tracks the shared trajectory.' },
+                { key: '009', label: 'Clip 3', note: 'Watch turning and boosts across the four cars: DONK preserves car headings and arena geometry closely matching the recording.' },
+                { key: '000', label: 'Clip 4', note: 'Fast corner play under the same four-player action stream; compare car trajectories and stadium walls across all four quadrants.' },
+              ]}
+              options={[
+                { key: 'mira', label: 'MIRA' },
+                { key: 'solaris', label: 'Solaris†' },
+                { key: 'gamma', label: 'γ-World†' },
+                { key: 'worldcast', label: 'WorldCast†' },
+              ]}
+              optionLabel="Compare with"
+              cols={[
+                { key: 'recording', label: 'Recording' },
+                { key: '{opt}', label: 'Baseline' },
+                { key: 'ours', label: 'DONK', ours: true },
+              ]} />
+          </div>
+        </section>
+
+        <section id="minute" class="block">
+          <div class="wide-width">
+            <div class="head-row reveal">
+              <div><h2>One minute</h2></div>
+              <p>Sixty seconds of closed-loop four-player play from our one-step model: each car steers toward the ball using DONK's own generated world state.</p>
+            </div>
+            <SyncGrid client:visible id="long" pattern="media/long/l{clip}_cl_hd.mp4"
+              clips={[{ key: '000', label: 'Clip 1' }, { key: '003', label: 'Clip 2' }]}
+              cols={[{ key: 'ours', label: 'DONK', sub: '1 step · closed-loop', ours: true }]} />
+          </div>
+        </section>
+
+        <section id="editing" class="block band">
+          <div class="wide-width">
+            <div class="head-row reveal">
+              <div><h2>Editing</h2></div>
+              <p>Starting from the same context and actions, a +3000 uu/s lateral impulse is injected into the generated ball state at t = 1.0 s (right); all four views follow the kicked ball.</p>
+            </div>
+            <SyncGrid client:visible id="edit" pattern="media/edit/e{clip}_hd_{col}.mp4"
+              clips={[{ key: '01', label: 'Clip 1' }, { key: '02', label: 'Clip 2' }, { key: '03', label: 'Clip 3' }, { key: '04', label: 'Clip 4' }]}
+              cols={[
+                { key: 'unedited', label: 'Unedited', sub: 'Same actions' },
+                { key: 'edited', label: 'Ball kicked', sub: '+3000 uu/s at 1.0 s', ours: true },
+              ]} />
+          </div>
+        </section>
+
+        <section id="paper" class="block">
+          <div class="content-width">
+            <div class="citation-heading reveal"><h2>Citation</h2></div>
+            <div class="citation-area reveal"><Citation bibtex={paper.bibtex} client:visible /></div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="content-width footer-main">
+        <div class="footer-brand">
+          <a class="wordmark footer-logo" href="#home"><img src={asset('brand/donk-mark-96.png')} alt="" /><b>DONK</b></a>
+          <p>{paper.tagline}</p>
+          <div class="footer-links">{paper.demoUrl && <a href={paper.demoUrl} target="_blank" rel="noreferrer">Demo</a>}{paper.paperPath && <a href={paper.paperPath.startsWith('http') ? paper.paperPath : asset(paper.paperPath)} target="_blank" rel="noreferrer">Paper</a>}<a href={paper.codeUrl} target="_blank" rel="noreferrer">Code</a><a href={paper.weightsUrl} target="_blank" rel="noreferrer">Weights</a>{paper.datasetUrl && <a href={paper.datasetUrl} target="_blank" rel="noreferrer">Data</a>}<a href="#paper">Citation</a></div>
+        </div>
+        <div class="footer-authors">
+          <h2>Authors</h2>
+          <p class="footer-names">{paper.authors.map(a => {
+            const sup = `${a.aff.join(',')}${(a as { equal?: boolean }).equal ? '*' : ''}`;
+            return <span>{(a as { url?: string }).url ? <a href={(a as { url?: string }).url}>{a.name}</a> : a.name}{sup && <sup>{sup}</sup>}</span>;
+          })}</p>
+          <p class="footer-affiliations">{paper.affiliations.map((n, i) => <span>{paper.affiliations.length > 1 && <sup>{i + 1}</sup>}{n}</span>)}<span><sup>*</sup>Equal contribution</span></p>
+          <p class="footer-note">Contact: <a href={`mailto:${paper.contact}`}>{paper.contact}</a></p>
+        </div>
+      </div>
+      <div class="content-width footer-bottom"><span>© 2026 DONK authors · videos labelled DONK are generated by the model · layout started from the ORBIA project page</span><a href="#home">Back to top ↑</a></div>
+    </footer>
+    <style is:global>
+      /* light footer and citation (no dark blocks below the hero) */
+      .site-footer { background: var(--paper-2) !important; color: var(--ink-2) !important; border-top: 1px solid var(--line); }
+      .site-footer .footer-logo, .site-footer .footer-names, .site-footer .footer-names a { color: var(--ink) !important; }
+      .site-footer .footer-brand p, .site-footer .footer-affiliations, .site-footer .footer-note, .site-footer .footer-bottom { color: var(--ink-2) !important; }
+      .site-footer .footer-links a { color: var(--ink) !important; border-color: var(--line) !important; background: #fff; }
+      .site-footer .footer-affiliations, .site-footer .footer-bottom { border-color: var(--line) !important; }
+      .site-footer .footer-authors h2 { color: #2b6fd6 !important; }
+      body .citation-panel { background: #f3f7fb !important; border: 1px solid #e0e8f0 !important; color: #2e4a62 !important; }
+      .method-fig { margin: 0; border-radius: 18px; overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 40px -30px rgba(10,30,50,.35); }
+      .method-fig img { display: block; width: 100%; height: auto; }
+      .res-radio { position: absolute; opacity: 0; pointer-events: none; }
+      .res-tablist { display: flex; gap: 6px; margin-bottom: 14px; }
+      .res-tab { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 14px; cursor: pointer; background: #fff; }
+      .res-board { display: none; overflow-x: auto; }
+      .res-radio-full:checked ~ .res-tablist .res-tab-full, .res-radio-same:checked ~ .res-tablist .res-tab-same { background: #2b6fd6; color: #fff; border-color: #2b6fd6; }
+      .res-radio-full:checked ~ .res-board-full, .res-radio-same:checked ~ .res-board-same { display: block; }
+      .res-table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+      .res-table th, .res-table td { padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+      .res-table th:first-child, .res-table td:first-child { text-align: left; }
+      .res-table th { font-weight: 600; font-size: 13px; color: var(--ink-2); }
+      .res-table th small { margin-left: 3px; color: #8a949e; }
+      .res-table tr.ours td { background: #eef4fc; }
+      .res-table tr.ours td:first-child { font-weight: 700; color: #2b6fd6; }
+      .res-table td.p1 { font-weight: 700; }
+      .res-table td.p2 { text-decoration: underline; text-underline-offset: 3px; }
+      .bars-note { font-size: 13px; color: var(--ink-2); margin-top: 14px; line-height: 1.6; }
+    </style>
+    <script>
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const reveal = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('in'); reveal.unobserve(entry.target); } }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => reduce ? el.classList.add('in') : reveal.observe(el));
+      const header = document.getElementById('site-header')!;
+      const dark = ['home'].map(id => document.getElementById(id)!);
+      const onScroll = () => {
+        const over = dark.some(el => { const r = el.getBoundingClientRect(); return r.top <= 66 && r.bottom > 64; });
+        header.classList.toggle('is-dark', over);
+        header.classList.toggle('is-top', window.scrollY < 10);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      const toggle = document.getElementById('nav-toggle')!;
+      const setOpen = (open: boolean) => { header.classList.toggle('nav-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+      toggle.addEventListener('click', () => setOpen(!header.classList.contains('nav-open')));
+      document.querySelectorAll('#site-nav a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    </script>
+  </body>
+</html>

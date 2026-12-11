@@ -1,0 +1,236 @@
+{
+ "columns": [
+  {
+   "key": "gfid",
+   "label": "gFID",
+   "better": "lower"
+  },
+  {
+   "key": "gfvd",
+   "label": "gFVD",
+   "better": "lower"
+  },
+  {
+   "key": "arr",
+   "label": "ARR",
+   "better": "higher"
+  },
+  {
+   "key": "attrib",
+   "label": "Attrib.",
+   "better": "higher"
+  },
+  {
+   "key": "xview",
+   "label": "X-view",
+   "better": "lower"
+  },
+  {
+   "key": "bounce",
+   "label": "Bounce",
+   "better": "lower"
+  },
+  {
+   "key": "gfid60",
+   "label": "gFID, 60 s",
+   "better": "lower"
+  }
+ ],
+ "blocks": [
+  {
+   "key": "full",
+   "label": "Full schedule",
+   "rows": [
+    {
+     "name": "MultiWorld",
+     "steps": "",
+     "ours": false,
+     "v": {
+      "gfid": 53.28,
+      "gfvd": 610.3,
+      "arr": 0.565,
+      "attrib": 0.095,
+      "xview": 3.056,
+      "bounce": 3.964,
+      "gfid60": null
+     }
+    },
+    {
+     "name": "Multics",
+     "steps": "",
+     "ours": false,
+     "v": {
+      "gfid": 22.87,
+      "gfvd": 208.2,
+      "arr": 0.891,
+      "attrib": 0.775,
+      "xview": 3.453,
+      "bounce": 1.525,
+      "gfid60": null
+     }
+    },
+    {
+     "name": "MIRA",
+     "steps": "10",
+     "ours": false,
+     "v": {
+      "gfid": 12.48,
+      "gfvd": 131.1,
+      "arr": 0.942,
+      "attrib": 0.873,
+      "xview": 1.035,
+      "bounce": 0.841,
+      "gfid60": 17.7
+     }
+    },
+    {
+     "name": "MIRA (PSD)",
+     "steps": "4",
+     "ours": false,
+     "v": {
+      "gfid": 12.79,
+      "gfvd": 137.4,
+      "arr": 0.932,
+      "attrib": 0.854,
+      "xview": 1.063,
+      "bounce": 0.888,
+      "gfid60": 17.49
+     }
+    },
+    {
+     "name": "MIRA (PSD)",
+     "steps": "1",
+     "ours": false,
+     "v": {
+      "gfid": 13.22,
+      "gfvd": 150.7,
+      "arr": 0.938,
+      "attrib": 0.864,
+      "xview": 1.058,
+      "bounce": 0.846,
+      "gfid60": 17.78
+     }
+    },
+    {
+     "name": "DONK",
+     "steps": "10",
+     "ours": true,
+     "v": {
+      "gfid": 12.28,
+      "gfvd": 130.0,
+      "arr": 0.942,
+      "attrib": 0.879,
+      "xview": 1.033,
+      "bounce": 0.744,
+      "gfid60": 17.97
+     }
+    },
+    {
+     "name": "DONK",
+     "steps": "4",
+     "ours": true,
+     "v": {
+      "gfid": 12.41,
+      "gfvd": 126.6,
+      "arr": 0.951,
+      "attrib": 0.896,
+      "xview": 1.013,
+      "bounce": 0.828,
+      "gfid60": 17.29
+     }
+    },
+    {
+     "name": "DONK",
+     "steps": "1",
+     "ours": true,
+     "v": {
+      "gfid": 12.23,
+      "gfvd": 128.7,
+      "arr": 0.949,
+      "attrib": 0.89,
+      "xview": 0.99,
+      "bounce": 0.876,
+      "gfid60": 17.17
+     }
+    }
+   ]
+  },
+  {
+   "key": "same",
+   "label": "Same training budget",
+   "rows": [
+    {
+     "name": "MIRA",
+     "steps": "10",
+     "ours": false,
+     "v": {
+      "gfid": 12.87,
+      "gfvd": 144.0,
+      "arr": 0.937,
+      "attrib": 0.854,
+      "xview": 1.312,
+      "bounce": 0.889,
+      "gfid60": null
+     }
+    },
+    {
+     "name": "Solaris†",
+     "steps": "10",
+     "ours": false,
+     "v": {
+      "gfid": 13.1,
+      "gfvd": 149.2,
+      "arr": 0.926,
+      "attrib": 0.844,
+      "xview": 1.342,
+      "bounce": 0.906,
+      "gfid60": null
+     }
+    },
+    {
+     "name": "γ-World†",
+     "steps": "10",
+     "ours": false,
+     "v": {
+      "gfid": 13.35,
+      "gfvd": 153.1,
+      "arr": 0.931,
+      "attrib": 0.849,
+      "xview": 1.542,
+      "bounce": 0.914,
+      "gfid60": null
+     }
+    },
+    {
+     "name": "WorldCast†",
+     "steps": "10",
+     "ours": false,
+     "v": {
+      "gfid": 13.08,
+      "gfvd": 161.7,
+      "arr": 0.846,
+      "attrib": 0.686,
+      "xview": 1.371,
+      "bounce": 1.399,
+      "gfid60": null
+     }
+    },
+    {
+     "name": "DONK",
+     "steps": "10",
+     "ours": true,
+     "v": {
+      "gfid": 11.81,
+      "gfvd": 131.6,
+      "arr": 0.937,
+      "attrib": 0.861,
+      "xview": 1.118,
+      "bounce": 0.8,
+      "gfid60": null
+     }
+    }
+   ]
+  }
+ ],
+ "note": "Rocket League: 256 clips of 4 s for the first six columns and 64 one-minute rollouts (final 10 s) for the last. † reproduced on our backbone."
+}
